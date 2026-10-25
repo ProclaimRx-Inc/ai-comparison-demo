@@ -1,0 +1,14 @@
+call_id,npi,sample_date,call_type,sample_product,lot_number,quantity
+a04Qk000003S5Sr,0898030635,2024-08-20,Detail with Sample,Trivaxa,50441,4
+a04Qk000003UMNx,1959406163,2024-08-21,Detail with Sample,Trivaxa,50441,2
+a04Qk0000041445,1959406163,2024-09-19,Detail with Sample,Trivaxa,50441,2
+a04Qk000004TMZ7,0898030635,2024-10-15,Detail with Sample,Trivaxa,50441,4
+a04Qk000006LY3F,1959406163,2025-02-12,Detail with Sample,Trivaxa,50441,6
+a04Qk000006becX,1959406163,2025-02-25,Detail with Sample,Trivaxa,50441,2
+a04Qk000006ewuf,2874097012,2025-02-27,Detail with Sample,Trivaxa,50441,3
+a04Qk000006nVaH,0898030635,2025-03-08,Detail with Sample,Zemlora,50441,2
+a04Qk000006yLvl,7238247225,2025-03-15,Detail with Sample,Trivaxa,50441,4
+a04Qk0000075EO5,0966923101,2025-03-21,Detail with Sample,Zemlora,50441,5
+a04Qk000007w0y5,1959406163,2025-05-04,Detail with Sample,Zemlora,50441,3
+a04Qk0000081C2X,0898030635,2025-05-11,Detail with Sample,Trivaxa,50441,2
+a04Qk000008Sc49,1959406163,2025-06-16,Detail with Sample,Trivaxa,50441,3

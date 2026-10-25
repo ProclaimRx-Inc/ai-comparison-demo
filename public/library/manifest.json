@@ -1,92 +1,72 @@
 [
   {
-    "id": "hcp-specialty",
-    "name": "HCP specialty dimension",
-    "path": "hcp_specialty.csv"
+    "id": "data-guide",
+    "name": "Data guide",
+    "path": "data_guide.md"
   },
   {
-    "id": "hcp-list",
-    "name": "HCP list",
-    "path": "hcp_list.csv"
+    "id": "hcp",
+    "name": "HCPs",
+    "path": "hcp.csv"
   },
   {
-    "id": "copay-activity",
-    "name": "Copay activity",
-    "path": "copay_activity.csv"
+    "id": "patient",
+    "name": "Patients",
+    "path": "patient.csv"
   },
   {
-    "id": "cost-activity",
-    "name": "Cost activity",
-    "path": "cost_activity.csv"
+    "id": "rx",
+    "name": "Rx (HCP prescribing activity)",
+    "path": "rx.csv"
   },
   {
-    "id": "speaker-activity",
-    "name": "Speaker activity",
-    "path": "speaker_activity.csv"
+    "id": "claims",
+    "name": "Claims",
+    "path": "claims.csv"
   },
   {
-    "id": "website-activity",
-    "name": "Website activity",
-    "path": "website_activity.csv"
+    "id": "rep-calls",
+    "name": "Sales rep calls",
+    "path": "rep_calls.csv"
   },
   {
-    "id": "email-activity",
+    "id": "samples",
+    "name": "Samples",
+    "path": "samples.csv"
+  },
+  {
+    "id": "email",
     "name": "Email activity",
-    "path": "email_activity.csv"
+    "path": "email.csv"
   },
   {
-    "id": "sample-activity",
-    "name": "Sample activity",
-    "path": "sample_activity.csv"
+    "id": "speaker-events",
+    "name": "Speaker events",
+    "path": "speaker_events.csv"
   },
   {
-    "id": "speaker-hcp-activity",
-    "name": "Speaker HCP activity",
-    "path": "speaker_hcp_activity.csv"
+    "id": "speaker-attendance",
+    "name": "Speaker event attendance",
+    "path": "speaker_attendance.csv"
   },
   {
-    "id": "paidsearch-activity",
-    "name": "Paid search activity",
-    "path": "paidsearch_activity.csv"
+    "id": "paid-media-weekly",
+    "name": "Paid media (weekly)",
+    "path": "paid_media_weekly.csv"
   },
   {
-    "id": "paidsocial-activity",
-    "name": "Paid social activity",
-    "path": "paidsocial_activity.csv"
+    "id": "website-daily",
+    "name": "Website activity (daily)",
+    "path": "website_daily.csv"
   },
   {
-    "id": "digitalmedia-activity",
-    "name": "Digital media activity",
-    "path": "digitalmedia_activity.csv"
+    "id": "copay-weekly",
+    "name": "Copay claims (weekly)",
+    "path": "copay_weekly.csv"
   },
   {
-    "id": "claims-processing-activity",
-    "name": "Claims processing activity",
-    "path": "claims_processing_activity.csv"
-  },
-  {
-    "id": "claims-status",
-    "name": "Claims status",
-    "path": "claims_status.csv"
-  },
-  {
-    "id": "dim-patient",
-    "name": "Patient dimension",
-    "path": "dim_patient.csv"
-  },
-  {
-    "id": "hcp-prescribing-activity",
-    "name": "HCP prescribing activity",
-    "path": "hcp_prescribing_activity.csv"
-  },
-  {
-    "id": "hcp-specialty-zip",
-    "name": "HCP specialty by ZIP",
-    "path": "hcp_specialty_zip.csv"
-  },
-  {
-    "id": "sales-rep-call-activity",
-    "name": "Sales rep call activity",
-    "path": "sales_rep_call_activity.csv"
+    "id": "marketing-cost-monthly",
+    "name": "Marketing cost (monthly)",
+    "path": "marketing_cost_monthly.csv"
   }
 ]

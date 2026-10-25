@@ -22,3 +22,5 @@ public/library/*.parquet
 # clerk configuration (can include secrets)
 /.clerk/
 .env
+# Full source parquets for scripts/build_combined_library.py
+data-src/

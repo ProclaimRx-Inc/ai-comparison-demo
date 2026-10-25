@@ -1,0 +1,171 @@
+npi,first_name,last_name,degree,specialty_code,specialty,profession,address1,city,state,zip,neurexa_target,bzs_hcp_priority,ped_hcp_priority,can_contact,can_share,bzs_ic_exclusion,imsid
+0209607429,HCP00361,Prescriber7429,MD,FM,Family Medicine,MD,7529 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+0260199592,HCP00457,Prescriber9592,MD,N,Neurology,MD,692 Main St,Scottsdale,AZ,85260,Y,,,Y,Y,N,37341
+0334787745,Lisa,Lewis,NP,P,Psychiatry,NP,12058 San Jose Blvd Ste 1003,Orange Park,FL,32073,,A,,Y,Y,N,7057800
+0477687523,HCP00836,Prescriber7523,MD,TS,,MD,7623 Main St,Chicago,IL,60612,Y,,,Y,Y,N,
+0488707492,HCP00857,Prescriber7492,MD,FM,Family Medicine,MD,7592 Main St,Tulsa,OK,74136,Y,,,Y,Y,N,7467037
+0722522312,HCP01274,Prescriber2312,MD,ADL,"Adolescent Medicine, Pediatrics",MD,2412 Main St,Memphis,TN,38117,Y,,,Y,Y,N,1616560
+0749621957,HCP01320,Prescriber1957,MD,FM,Family Medicine,MD,2057 Main St,Kannapolis,NC,28081,Y,,,Y,Y,N,6483984
+0898030635,Alexander,Garcia,MD,AI,Allergy and Immunology,MD,116 Wilkesboro Ave,North Wilkesboro,NC,28659,Y,,,Y,Y,N,2302445
+0902824860,HCP01596,Prescriber4860,NP,EM,,NP,4960 Main St,Philadelphia,PA,19104,Y,,,Y,Y,N,
+0919909608,HCP01624,Prescriber9608,MD,IM,Internal Medicine,MD,708 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+0932712662,HCP01644,Prescriber2662,PA,FM,Family Medicine,PA,2762 Main St,Oak Ridge,NC,27310,Y,,,Y,Y,N,4805071
+0966923101,Brittany,Bruce,MD,PD,Pediatrics,MD,6671 13th Ave N Ste 1D,St Petersburg,FL,33710,,C,,Y,Y,N,7476900
+1294518018,HCP02299,Prescriber8018,DO,ADM,Addiction Medicine,DO,8118 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+1294666122,HCP02301,Prescriber6122,MD,P,Psychiatry,MD,6222 Main St,Birmingham,AL,35209,Y,,,Y,Y,N,1595523
+1295993858,HCP02306,Prescriber3858,MD,PD,Pediatrics,MD,3958 Main St,Brandon,MS,39042,Y,,,Y,Y,N,1950810
+1320351434,Debbie,Becker,PA,P,Psychiatry,PA,115 Southport Rd Ste C,Greenville,SC,29615,,A,,Y,Y,N,7783375
+1333959620,HCP02376,Prescriber9620,MD,FM,Family Medicine,MD,720 Main St,Fort Mill,SC,29715,Y,,,Y,Y,N,6120538
+1460932506,HCP02606,Prescriber2506,NP,FM,Family Medicine,NP,2606 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+1471204659,HCP02625,Prescriber4659,MD,IM,Internal Medicine,MD,4759 Main St,Charlotte,NC,28244,Y,,,Y,Y,N,6701432
+1503750865,HCP02681,Prescriber0865,MD,PD,Pediatrics,MD,965 Main St,Birmingham,AL,35233,Y,,,Y,Y,N,
+1537731149,HCP02750,Prescriber1149,MD,FM,Family Medicine,MD,1249 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+1540489160,HCP02757,Prescriber9160,MD,PD,Pediatrics,MD,260 Main St,Fairfield,OH,45014,Y,,,Y,Y,N,1947002
+1560760274,Lawrence,Ross,DO,FM,Family Medicine,MD,339 McIntosh Ave,Orange Park,FL,32073,,C,,Y,Y,N,
+1647686625,Joshua,Miller,MD,IM,Internal Medicine,MD,1280 Hospital Dr Unit 201,Mount Pleasant,SC,29464,,B,,Y,Y,N,2561581
+1665030303,HCP02969,Prescriber0303,MD,PTH,,MD,403 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+1858749035,Michael,Cole,MD,FM,Family Medicine,MD,5860 Ranch Lake Blvd Ste 200,Bradenton,FL,34202,,B,,Y,Y,N,
+1919532208,Paul,Crawford PhD,MD,PD,Pediatrics,MD,5495 N Bend Rd,Dayton,OH,45420,,B,,Y,Y,N,
+1959406163,Thomas,Smith,MD,P,Psychiatry,MD,3312 N Oak Street Ext Bldg D,Valdosta,GA,31605,,C,,Y,Y,N,
+1996971356,Gina,Williams,MD,P,Psychiatry,MD,9263 Medical Plaza Dr Ste A,Charleston,SC,29406,,B,,Y,Y,N,4314022
+2015333340,John,Little,NP,P,Psychiatry,DO,1911 N Fairfield Rd Ste 310,Dayton,OH,45410,,A,,Y,Y,N,
+2020520506,HCP03588,Prescriber0506,MD,PD,Pediatrics,MD,606 Main St,Louisville,KY,40243,Y,,,Y,Y,N,2392420
+2069737897,Amanda,Sanchez,MD,FM,Family Medicine,NP,993 Johnson Ferry Rd NE Bldg F Ste 210,Atlanta,GA,30342,,C,,Y,Y,N,
+2112870144,HCP03756,Prescriber0144,MD,DBP,Developmental-Behavioral Pediatrics,MD,244 Main St,Philadelphia,PA,19104,Y,,,Y,Y,N,804800
+2180873302,HCP03876,Prescriber3302,MD,P,Psychiatry,MD,3402 Main St,Scottsdale,AZ,85260,Y,,,Y,Y,N,4415498
+2194724179,HCP03902,Prescriber4179,MD,PD,Pediatrics,MD,4279 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+2267178301,HCP04024,Prescriber8301,MD,IM,Internal Medicine,MD,8401 Main St,Rincon,GA,31326,Y,,,Y,Y,N,2300213
+2558910386,HCP04558,Prescriber0386,DMD,DEN,,DMD,486 Main St,Miami,FL,33136,Y,,,Y,Y,Y,
+2663526933,HCP04770,Prescriber6933,MD,PD,Pediatrics,MD,7033 Main St,Concord,NC,28025,Y,,,Y,Y,N,6595290
+2728316409,HCP04872,Prescriber6409,MD,PD,Pediatrics,MD,6509 Main St,Portage,MI,49024,Y,,,Y,Y,N,753269
+2874097012,Meghan,Wilkerson,NP,FM,Family Medicine,NP,10273 Gould Dr,Saint Francisville,LA,70775,,,A,Y,Y,N,6921386
+2897037069,HCP05173,Prescriber7069,DO,PD,Pediatrics,DO,7169 Main St,Waukee,IA,50263,Y,,,Y,Y,N,7235148
+2913333011,HCP05198,Prescriber3011,MD,PM,Physical Medicine and Rehabilitation,MD,3111 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+2951735899,HCP05270,Prescriber5899,MD,PD,Pediatrics,MD,5999 Main St,Raleigh,NC,27608,Y,,,Y,Y,N,1980020
+2988986690,HCP05339,Prescriber6690,NP,P,Psychiatry,NP,6790 Main St,Sarasota,FL,34231,Y,,,Y,Y,N,7637797
+3093023547,HCP05530,Prescriber3547,MD,PUD,Pulmonary Diseases,MD,3647 Main St,Lubbock,TX,79415,Y,,,Y,Y,N,4715584
+3152496265,HCP05648,Prescriber6265,MD,P,Psychiatry,MD,6365 Main St,Scottsdale,AZ,85251,Y,,,Y,Y,N,4284973
+3246626128,HCP05833,Prescriber6128,MD,PS,,MD,6228 Main St,Houston,TX,77030,Y,,,Y,Y,Y,
+3263133783,HCP05862,Prescriber3783,NP,U,,NP,3883 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+3275005368,HCP05875,Prescriber5368,MD,CHP,Child and Adolescent Psychiatry,MD,5468 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+3342303481,HCP05984,Prescriber3481,MD,FM,Family Medicine,MD,3581 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+3394312375,HCP06062,Prescriber2375,NP,GP,General Practice,NP,2475 Main St,Salisbury,NC,28147,Y,,,Y,Y,N,5730085
+3471726047,HCP06187,Prescriber6047,DO,FM,Family Medicine,DO,6147 Main St,Pooler,GA,31322,Y,,,Y,Y,N,2213619
+3541312877,HCP06307,Prescriber2877,NP,FM,Family Medicine,NP,2977 Main St,Kansas City,KS,66109,Y,,,Y,Y,N,4614464
+3542325523,Jennifer,Richardson,MD,DBP,Developmental-Behavioral Pediatrics,MD,4848 E Cactus Rd Ste 940,Scottsdale,AZ,85254,,C,,Y,Y,N,1899514
+3556295077,HCP06332,Prescriber5077,MD,FM,Family Medicine,MD,5177 Main St,Charlotte,NC,28210,Y,,,Y,Y,N,2137876
+3591849833,Donna,Chambers,NP,P,Psychiatry,DO,3701 Union Dr Ste 100,Lincoln,NE,68516,,B,,Y,Y,N,
+3635408476,HCP06483,Prescriber8476,MD,AN,Anesthesiology,MD,8576 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+3720724605,HCP06656,Prescriber4605,MD,P,Psychiatry,MD,4705 Main St,Augusta,GA,30912,Y,,,Y,Y,N,3549672
+3817045042,HCP06839,Prescriber5042,RN,GS,,RN,5142 Main St,Cleveland,OH,44195,Y,,,Y,Y,N,
+3823339649,HCP06852,Prescriber9649,MD,PS,,MD,749 Main St,Cleveland,OH,44195,Y,,,Y,Y,Y,
+3911299522,HCP07030,Prescriber9522,MD,PD,Pediatrics,MD,622 Main St,New York,NY,10065,Y,,,Y,Y,N,6703083
+3949186334,HCP07112,Prescriber6334,MD,P,Psychiatry,MD,6434 Main St,Philadelphia,PA,19104,Y,,,Y,Y,N,6988310
+4058903917,HCP07309,Prescriber3917,MD,CHP,Child and Adolescent Psychiatry,MD,4017 Main St,Jacksonville,FL,32209,Y,,,Y,Y,N,2440064
+4065948754,Robin,Sanchez,NP,P,Psychiatry,NP,1350 NW 138th St Ste 200,Des Moines,IA,50314,,B,,Y,Y,N,7284911
+4120724099,HCP07404,Prescriber4099,DO,FSM,,DO,4199 Main St,Cleveland,OH,44195,Y,,,Y,Y,N,
+4177171470,HCP07521,Prescriber1470,MD,P,Psychiatry,MD,1570 Main St,Dallas,TX,75390,Y,,,Y,Y,N,6466989
+4224755933,HCP07611,Prescriber5933,DO,FM,Family Medicine,DO,6033 Main St,Rock Hill,SC,29732,Y,,,Y,Y,N,6908197
+4309983158,HCP07761,Prescriber3158,MD,CHP,Child and Adolescent Psychiatry,MD,3258 Main St,Charlotte,NC,28211,Y,,,Y,Y,N,7131789
+4311749126,HCP07769,Prescriber9126,MD,OBG,Obstetrics and Gynecology,MD,226 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+4312155969,HCP07770,Prescriber5969,RN,PD,Pediatrics,RN,6069 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+4420143823,HCP07959,Prescriber3823,MD,PD,Pediatrics,MD,3923 Main St,Charlotte,NC,28226,Y,,,Y,Y,N,2460832
+4448328468,HCP08005,Prescriber8468,NP,GP,General Practice,NP,8568 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+4548831684,HCP08174,Prescriber1684,NP,FM,Family Medicine,NP,1784 Main St,Columbus,MS,39705,Y,,,Y,Y,N,6558315
+4593284732,HCP08251,Prescriber4732,MD,PD,Pediatrics,MD,4832 Main St,Orlando,FL,32819,Y,,,Y,Y,N,746726
+4666164186,HCP08382,Prescriber4186,MD,PD,Pediatrics,,4286 Main St,Houston,TX,77030,Y,,,Y,Y,,
+4699280137,HCP08439,Prescriber0137,PA,P,Psychiatry,PA,237 Main St,Moosic,PA,18507,Y,,,Y,Y,N,6836314
+4713059440,HCP08466,Prescriber9440,NP,GP,General Practice,NP,540 Main St,San Diego,CA,92122,Y,,,Y,Y,N,7025161
+4721585221,HCP08483,Prescriber5221,PA,FM,Family Medicine,PA,5321 Main St,Raleigh,NC,27615,Y,,,Y,Y,N,6642097
+4748013667,HCP08527,Prescriber3667,MD,PD,Pediatrics,MD,3767 Main St,Greenville,TX,75402,Y,,,Y,Y,N,1879324
+4780076994,HCP08595,Prescriber6994,DO,FM,Family Medicine,DO,7094 Main St,Henderson,KY,42420,Y,,,Y,Y,N,6211645
+4844489340,HCP08705,Prescriber9340,MD,PD,Pediatrics,MD,440 Main St,West Monroe,LA,71291,Y,,,Y,Y,N,6784290
+4862161942,HCP08741,Prescriber1942,MD,IM,Internal Medicine,MD,2042 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+4863985556,Michelle,Perez,NP,P,Psychiatry,DO,716 Seminole Blvd,Temple Ter,FL,33637,,B,,Y,Y,Y,
+4882034568,HCP08784,Prescriber4568,MD,PD,Pediatrics,,4668 Main St,Houston,TX,77030,Y,,,Y,Y,,
+4933255102,HCP08876,Prescriber5102,MD,P,Psychiatry,MD,5202 Main St,Houston,TX,77030,Y,,,Y,Y,N,790778
+5084021603,HCP09144,Prescriber1603,NP,FM,Family Medicine,NP,1703 Main St,Cincinnati,OH,45252,Y,,,Y,Y,N,7424106
+5087136483,HCP09150,Prescriber6483,MD,EM,,MD,6583 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+5240527535,HCP09445,Prescriber7535,MD,PD,Pediatrics,MD,7635 Main St,Dayton,OH,45432,Y,,,Y,Y,N,7186526
+5242516456,HCP09449,Prescriber6456,MD,IM,Internal Medicine,MD,6556 Main St,Alpharetta,GA,30004,Y,,,Y,Y,N,1895020
+5431247263,HCP09786,Prescriber7263,DO,IM,Internal Medicine,DO,7363 Main St,Richmond,VA,23298,Y,,,Y,Y,N,
+5435278493,HCP09793,Prescriber8493,APRN,MID,,APRN,8593 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+5458767226,HCP09835,Prescriber7226,MD,UCM,Urgent Care Medicine,MD,7326 Main St,Roswell,GA,30076,Y,,,Y,Y,Y,4410898
+5473918992,Jennifer,Mckee,NP,P,Psychiatry,NP,1907 S 17th St Ste 1,Wilmington,NC,28401,,A,,Y,Y,N,7837289
+5497261335,HCP09903,Prescriber1335,MD,PD,Pediatrics,MD,1435 Main St,Shreveport,LA,71104,Y,,,Y,Y,N,1870351
+5525000014,HCP09951,Prescriber0014,DMD,DEN,,DMD,114 Main St,Houston,TX,77030,Y,,,Y,Y,Y,
+5699424927,David,Carter,PA,P,Psychiatry,PA,30300 Telegraph Rd Ste 310,Bingham Farms,MI,48025,,A,,Y,Y,N,7165086
+5801549896,Frank,Cook,NP,CHP,Child and Adolescent Psychiatry,NP,2 Split Rock Dr Ste 11,Haddonfield,NJ,08033,,B,,Y,Y,N,5438784
+5839719484,HCP10511,Prescriber9484,PA,GP,General Practice,PA,584 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+5873557678,Anthony,Wells,NP,PD,Pediatrics,NP,3411 Graystone Pl SE,Conover,NC,28613,Y,,,Y,Y,N,6964622
+5903152652,HCP10624,Prescriber2652,PA,GP,General Practice,PA,2752 Main St,Richmond,VA,23298,Y,,,Y,Y,N,
+5933844700,HCP10698,Prescriber4700,PA,ON,,PA,4800 Main St,Chicago,IL,60612,Y,,,Y,Y,N,
+5962793058,HCP10747,Prescriber3058,MD,IM,Internal Medicine,MD,3158 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+6009812890,HCP10826,Prescriber2890,PA,GS,,PA,2990 Main St,Indianapolis,IN,46202,Y,,,Y,Y,N,
+6032999220,HCP10872,Prescriber9220,NP,P,Psychiatry,NP,320 Main St,Topeka,KS,66622,Y,,,Y,Y,N,6947789
+6043245161,HCP10893,Prescriber5161,NP,PYG,,NP,5261 Main St,Houston,TX,77030,Y,,,Y,Y,N,5521561
+6207141547,HCP11162,Prescriber1547,MD,PD,Pediatrics,MD,1647 Main St,Tallahassee,FL,32303,Y,,,Y,Y,N,4732450
+6252473017,HCP11246,Prescriber3017,DDS,DEN,,DDS,3117 Main St,Houston,TX,77030,Y,,,Y,Y,Y,
+6255338390,HCP11249,Prescriber8390,DO,PD,Pediatrics,DO,8490 Main St,Greenville,TX,75402,Y,,,Y,Y,N,3575628
+6359203655,HCP11417,Prescriber3655,MD,P,Psychiatry,MD,3755 Main St,Matthews,NC,28105,Y,,,Y,Y,N,6697891
+6391653876,HCP11470,Prescriber3876,MD,P,Psychiatry,MD,3976 Main St,Daytona Beach,FL,32117,Y,,,Y,Y,N,4651413
+6417716974,HCP11518,Prescriber6974,MD,FM,Family Medicine,MD,7074 Main St,Rome,GA,30165,Y,,,Y,Y,N,7115063
+6426425560,Christina,Duncan,DO,PD,Pediatrics,DO,493 Prosperity Lake Dr,St Augustine,FL,32092,,C,,Y,Y,N,1754911
+6558314098,Tracy,Miller,MD,P,Psychiatry,MD,777 International Pkwy Ste 260,Flower Mound,TX,75022,,A,,Y,Y,N,1863631
+6614960544,HCP11878,Prescriber0544,MD,GE,Gastroenterology,MD,644 Main St,Houston,TX,77030,Y,,,Y,Y,Y,
+6665082551,HCP11971,Prescriber2551,DO,GP,General Practice,DO,2651 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+6690178170,Jacob,Bailey,NP,P,Psychiatry,PA,600 5th St Ste 200,Ames,IA,50010,,A,,Y,Y,N,
+6796305907,Kevin,Wright,DO,FM,Family Medicine,DO,3400 Old Milton Pkwy Ste C270,Alpharetta,GA,30005,,A,,Y,Y,N,6214772
+6981113444,HCP12487,Prescriber3444,HBP,GP,General Practice,HBP,3544 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+7005926827,Patricia,Stout,PA,FM,Family Medicine,PA,4951 W 18th St,Lawrence,KS,66047,,C,,Y,Y,N,7236927
+7020431305,HCP12564,Prescriber1305,MD,FM,Family Medicine,MD,1405 Main St,Lexington,KY,40509,Y,,,Y,Y,N,405531
+7036441179,HCP12594,Prescriber1179,PA,HOS,Hospitalist,PA,1279 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+7044574003,HCP12606,Prescriber4003,NP,PD,Pediatrics,NP,4103 Main St,Irmo,SC,29063,Y,,,Y,Y,N,2986074
+7148225149,HCP12809,Prescriber5149,PA,GP,General Practice,PA,5249 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+7197294080,HCP12900,Prescriber4080,MD,PD,Pediatrics,MD,4180 Main St,Houston,TX,77030,Y,,,Y,Y,N,1270835
+7238247225,Gabriel,Herman,NP,FM,Family Medicine,DDS,1925 W Park Dr,North Wilkesboro,NC,28659,Y,,,Y,Y,Y,
+7270460697,HCP13015,Prescriber0697,MD,P,Psychiatry,MD,797 Main St,Pleasanton,CA,94588,Y,,,Y,Y,N,6627674
+7341413790,HCP13150,Prescriber3790,PA,P,Psychiatry,PA,3890 Main St,New Albany,IN,47150,Y,,,Y,Y,N,2110523
+7404106907,HCP13270,Prescriber6907,MD,P,Psychiatry,MD,7007 Main St,New York,NY,10011,Y,,,Y,Y,N,70100
+7406951247,HCP13274,Prescriber1247,NP,PD,Pediatrics,NP,1347 Main St,Chicago,IL,60612,Y,,,Y,Y,N,
+7459668295,Megan,Fernandez,MD,FM,Family Medicine,MD,370 State Highway 121 Ste 100,Coppell,TX,75019,,A,,Y,Y,N,
+7634697329,HCP13672,Prescriber7329,MD,PD,Pediatrics,MD,7429 Main St,Scottsdale,AZ,85260,Y,,,Y,Y,N,733244
+7671694089,HCP13741,Prescriber4089,MD,FM,Family Medicine,MD,4189 Main St,North Ridgeville,OH,44039,Y,,,Y,Y,N,800780
+7701879185,HCP13791,Prescriber9185,NP,P,Psychiatry,NP,285 Main St,Toledo,OH,43617,Y,,,Y,Y,N,7718564
+7764791578,HCP13913,Prescriber1578,MD,FM,Family Medicine,MD,1678 Main St,Omaha,NE,68198,Y,,,Y,Y,N,
+7782712222,Stephanie,Brown,NP,GP,General Practice,NP,715 Medical Center Dr,Wilmington,NC,28401,,B,,Y,Y,N,
+7788833344,HCP13960,Prescriber3344,MD,FM,Family Medicine,MD,3444 Main St,Collegeville,PA,19426,Y,,,Y,Y,N,1956462
+7816661846,HCP14011,Prescriber1846,PA,GP,General Practice,PA,1946 Main St,Atlanta,GA,30322,Y,,,Y,Y,N,
+7919253536,Natalie,Smith,MD,DBP,Developmental-Behavioral Pediatrics,NP,5120 Paulsen St,Savannah,GA,31405,,C,,Y,Y,N,
+7922091548,HCP14201,Prescriber1548,MD,PD,Pediatrics,,1648 Main St,Houston,TX,77030,Y,,,Y,Y,,
+7939275322,HCP14227,Prescriber5322,DO,DBP,Developmental-Behavioral Pediatrics,DO,5422 Main St,West Des Moines,IA,50266,Y,,,Y,Y,N,4762044
+7949701603,HCP14243,Prescriber1603,PA,GP,General Practice,PA,1703 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+8012846944,HCP14373,Prescriber6944,NP,FM,Family Medicine,NP,7044 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+8139436896,HCP14592,Prescriber6896,DO,FM,Family Medicine,DO,6996 Main St,Miami,FL,33136,Y,,,Y,Y,N,
+8166963248,HCP14642,Prescriber3248,NP,FM,Family Medicine,NP,3348 Main St,Indianapolis,IN,46202,Y,,,Y,Y,N,
+8231099428,Kim,Hansen,MD,PD,Pediatrics,MD,7810 5 Mile Rd,Cincinnati,OH,45243,,C,,Y,Y,N,
+8262759690,HCP14802,Prescriber9690,DO,IM,Internal Medicine,DO,790 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+8296714027,HCP14863,Prescriber4027,MD,HOS,Hospitalist,MD,4127 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+8304615249,Jessica,Bell,MD,P,Psychiatry,PVN,80 S Tuttle Ave Ste 110,Sarasota,FL,34237,,B,,Y,Y,N,
+8313970090,HCP14892,Prescriber0090,NP,GP,General Practice,NP,190 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+8506545487,HCP15235,Prescriber5487,NP,NPM,Neonatal-Perinatal Medicine,NP,5587 Main St,Houston,TX,77030,Y,,,Y,Y,Y,
+8591577526,HCP15398,Prescriber7526,MD,FM,Family Medicine,MD,7626 Main St,Ft Mitchell,KY,41017,Y,,,Y,Y,N,4886578
+8825477231,HCP15772,Prescriber7231,NP,FM,Family Medicine,NP,7331 Main St,Wilmington,NC,28401,Y,,,Y,Y,N,3562141
+8942697513,HCP15976,Prescriber7513,MD,P,Psychiatry,MD,7613 Main St,Houston,TX,77030,Y,,,Y,Y,N,4521581
+8945020632,HCP15983,Prescriber0632,MD,P,Psychiatry,MD,732 Main St,Mobile,AL,36608,Y,,,Y,Y,N,6581841
+8969264441,HCP16028,Prescriber4441,DO,FM,Family Medicine,DO,4541 Main St,Dalton,GA,30720,Y,,,Y,Y,N,6326590
+8973249585,Scott,Mahoney,MD,P,Psychiatry,MD,712 N Washington Ave Ste 411,Dallas,TX,75246,,A,,Y,Y,N,2244859
+8986072285,Kimberly,Zamora,NP,P,Psychiatry,MD,3600 Lincoln Way Ste 4,Ames,IA,50010,,A,,Y,Y,N,
+8995163499,HCP16067,Prescriber3499,DO,FM,Family Medicine,DO,3599 Main St,Asheboro,NC,27203,Y,,,Y,Y,N,2467177
+9028036313,HCP16110,Prescriber6313,MD,P,Psychiatry,MD,6413 Main St,Newport Beach,CA,92660,Y,,,Y,Y,N,4847578
+9036775682,HCP16123,Prescriber5682,MD,GP,General Practice,MD,5782 Main St,New Orleans,LA,70112,Y,,,Y,Y,N,
+9217983799,HCP16443,Prescriber3799,MD,DBP,Developmental-Behavioral Pediatrics,MD,3899 Main St,Charlottesville,VA,22908,Y,,,Y,Y,N,7349400
+9224283245,HCP16453,Prescriber3245,NP,CHP,Child and Adolescent Psychiatry,NP,3345 Main St,Raleigh,NC,27615,Y,,,Y,Y,N,3122107
+9281467506,Alexis,Johnson,MD,PD,Pediatrics,MD,7810 5 Mile Rd,Cincinnati,OH,45230,,C,,Y,Y,N,
+9358808942,HCP16711,Prescriber8942,DO,FM,Family Medicine,DO,9042 Main St,Hamilton,OH,45013,Y,,,Y,Y,N,2410162
+9367009302,Justin,Hartman,MD,P,Psychiatry,PA,1138 E Chestnut Ave Ste 1C,Vineland,NJ,08360,,B,,Y,Y,N,
+9479016183,Mrs.,Annette Fitzgerald,MD,OTO,Otolaryngology,DO,110 Charlois Blvd,Winston Salem,NC,27103,Y,,,Y,Y,N,
+9485084676,Thomas,Abbott,MD,FM,Family Medicine,,102 Harth Pl,Summerville,SC,29485,,C,,Y,Y,,
+9683237175,HCP17285,Prescriber7175,NP,FM,Family Medicine,NP,7275 Main St,Spring Hill,TN,37174,Y,,,Y,Y,N,6392496
+9878769292,HCP17614,Prescriber9292,MD,D,Dermatology,MD,392 Main St,Houston,TX,77030,Y,,,Y,Y,N,
+9965266866,HCP17793,Prescriber6866,MD,EM,,MD,6966 Main St,Baton Rouge,LA,70808,Y,,,Y,Y,N,7110230

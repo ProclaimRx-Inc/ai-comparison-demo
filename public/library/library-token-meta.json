@@ -1,539 +1,281 @@
 {
   "version": 3,
   "method": "provider precalc (offline) + chars/4 fallback",
-  "fileSeparatorTokens": {
-    "gpt-5.5": 12,
-    "gpt-5.4-mini": 12,
-    "gemini-3.1-flash-lite": 5,
-    "gemini-3.1-pro-preview": 5,
-    "claude-opus-4-7": 14,
-    "claude-sonnet-4-6": 10
-  },
   "byManifestId": {
-    "hcp-specialty": 347,
-    "hcp-list": 183950,
-    "copay-activity": 967,
-    "cost-activity": 8721,
-    "speaker-activity": 10385,
-    "website-activity": 6773,
-    "email-activity": 194960,
-    "sample-activity": 68942,
-    "speaker-hcp-activity": 151203,
-    "paidsearch-activity": 161951,
-    "paidsocial-activity": 136597,
-    "digitalmedia-activity": 89239,
-    "claims-processing-activity": 209785,
-    "claims-status": 195678,
-    "dim-patient": 203685,
-    "hcp-prescribing-activity": 200951,
-    "hcp-specialty-zip": 210534,
-    "sales-rep-call-activity": 195447
+    "data-guide": 526,
+    "hcp": 4504,
+    "patient": 53769,
+    "rx": 81502,
+    "claims": 38359,
+    "rep-calls": 27365,
+    "samples": 274,
+    "email": 8964,
+    "speaker-events": 2183,
+    "speaker-attendance": 234,
+    "paid-media-weekly": 15337,
+    "website-daily": 2960,
+    "copay-weekly": 203,
+    "marketing-cost-monthly": 1662
   },
   "byFilePath": {
-    "hcp_specialty.csv": 347,
-    "hcp_list.csv": 183950,
-    "copay_activity.csv": 967,
-    "cost_activity.csv": 8721,
-    "speaker_activity.csv": 10385,
-    "website_activity.csv": 6773,
-    "email_activity.csv": 194960,
-    "sample_activity.csv": 68942,
-    "speaker_hcp_activity.csv": 151203,
-    "paidsearch_activity.csv": 161951,
-    "paidsocial_activity.csv": 136597,
-    "digitalmedia_activity.csv": 89239,
-    "claims_processing_activity.csv": 209785,
-    "claims_status.csv": 195678,
-    "dim_patient.csv": 203685,
-    "hcp_prescribing_activity.csv": 200951,
-    "hcp_specialty_zip.csv": 210534,
-    "sales_rep_call_activity.csv": 195447
+    "data_guide.md": 526,
+    "hcp.csv": 4504,
+    "patient.csv": 53769,
+    "rx.csv": 81502,
+    "claims.csv": 38359,
+    "rep_calls.csv": 27365,
+    "samples.csv": 274,
+    "email.csv": 8964,
+    "speaker_events.csv": 2183,
+    "speaker_attendance.csv": 234,
+    "paid_media_weekly.csv": 15337,
+    "website_daily.csv": 2960,
+    "copay_weekly.csv": 203,
+    "marketing_cost_monthly.csv": 1662
   },
   "fileStats": {
-    "hcp_specialty.csv": {
-      "estimatedTokens": 347,
-      "rows": 54,
-      "columns": 2,
-      "sizeBytes": 1288,
+    "data_guide.md": {
+      "estimatedTokens": 526,
+      "rows": 30,
+      "columns": 1,
+      "sizeBytes": 2020,
       "libraryPromptTokensByModel": {
-        "gpt-5.5": 414,
-        "gpt-5.4-mini": 414,
-        "gemini-3.1-flash-lite": 400,
-        "gemini-3.1-pro-preview": 400,
-        "claude-opus-4-7": 805,
-        "claude-sonnet-4-6": 519
+        "claude-opus-4-7": 845,
+        "claude-sonnet-4-6": 647,
+        "gpt-5.5": 571,
+        "gemini-3.1-flash-lite": 631,
+        "gemini-3.1-pro-preview": 631
       },
-      "maxLibraryPromptTokens": 805
+      "maxLibraryPromptTokens": 845
     },
-    "hcp_list.csv": {
-      "estimatedTokens": 183950,
-      "rows": 9167,
-      "columns": 14,
-      "sizeBytes": 735723,
+    "hcp.csv": {
+      "estimatedTokens": 4504,
+      "rows": 170,
+      "columns": 18,
+      "sizeBytes": 17946,
       "libraryPromptTokensByModel": {
-        "gemini-3.1-flash-lite": 492980,
-        "gemini-3.1-pro-preview": 492980,
-        "gpt-5.5": 316361,
-        "gpt-5.4-mini": 316361,
-        "claude-opus-4-7": 499950,
-        "claude-sonnet-4-6": 377064
+        "claude-opus-4-7": 11971,
+        "claude-sonnet-4-6": 8961,
+        "gpt-5.5": 7408,
+        "gemini-3.1-flash-lite": 11147,
+        "gemini-3.1-pro-preview": 11147
       },
-      "maxLibraryPromptTokens": 499950,
-      "truncation": {
-        "strategy": "row-cap",
-        "budgetTokens": 500000,
-        "dateColumn": null,
-        "timeFrame": null,
-        "keyRange": {
-          "column": "npi",
-          "start": "0000321165",
-          "end": "4243630594"
-        },
-        "full": {
-          "rows": 21435,
-          "sizeBytes": 1720507,
-          "estimatedTokens": 430146
-        }
-      }
+      "maxLibraryPromptTokens": 11971
     },
-    "copay_activity.csv": {
-      "estimatedTokens": 967,
-      "rows": 276,
-      "columns": 2,
-      "sizeBytes": 3776,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 2520,
-        "gpt-5.4-mini": 2520,
-        "gemini-3.1-flash-lite": 3795,
-        "gemini-3.1-pro-preview": 3795,
-        "claude-opus-4-7": 2548,
-        "claude-sonnet-4-6": 2527
-      },
-      "maxLibraryPromptTokens": 3795
-    },
-    "cost_activity.csv": {
-      "estimatedTokens": 8721,
-      "rows": 1197,
-      "columns": 4,
-      "sizeBytes": 34793,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 19102,
-        "gpt-5.4-mini": 19102,
-        "gemini-3.1-flash-lite": 27551,
-        "gemini-3.1-pro-preview": 27551,
-        "claude-opus-4-7": 22033,
-        "claude-sonnet-4-6": 19424
-      },
-      "maxLibraryPromptTokens": 27551
-    },
-    "speaker_activity.csv": {
-      "estimatedTokens": 10385,
-      "rows": 1277,
-      "columns": 4,
-      "sizeBytes": 41444,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 18917,
-        "gpt-5.4-mini": 18917,
-        "gemini-3.1-flash-lite": 26218,
-        "gemini-3.1-pro-preview": 26218,
-        "claude-opus-4-7": 26725,
-        "claude-sonnet-4-6": 20652
-      },
-      "maxLibraryPromptTokens": 26725,
-      "dateRange": {
-        "column": "date",
-        "start": "2020-04-17",
-        "end": "2025-06-29"
-      }
-    },
-    "website_activity.csv": {
-      "estimatedTokens": 6773,
-      "rows": 801,
-      "columns": 5,
-      "sizeBytes": 26995,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 15074,
-        "gpt-5.4-mini": 15074,
-        "gemini-3.1-flash-lite": 26989,
-        "gemini-3.1-pro-preview": 26989,
-        "claude-opus-4-7": 15109,
-        "claude-sonnet-4-6": 15082
-      },
-      "maxLibraryPromptTokens": 26989,
-      "dateRange": {
-        "column": "date",
-        "start": "2023-04-22",
-        "end": "2025-06-30"
-      }
-    },
-    "email_activity.csv": {
-      "estimatedTokens": 194960,
-      "rows": 4726,
-      "columns": 9,
-      "sizeBytes": 779749,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 470255,
-        "claude-sonnet-4-6": 397205,
-        "gpt-5.5": 354266,
-        "gpt-5.4-mini": 354266,
-        "gemini-3.1-flash-lite": 511427,
-        "gemini-3.1-pro-preview": 511427
-      },
-      "maxLibraryPromptTokens": 511427,
-      "dateRange": {
-        "column": "created_date",
-        "start": "2025-02-06",
-        "end": "2025-03-06"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "created_date",
-        "timeFrame": {
-          "start": "2025-02-06",
-          "end": "2025-03-06"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 80158,
-          "sizeBytes": 13100036,
-          "estimatedTokens": 3275032
-        }
-      }
-    },
-    "sample_activity.csv": {
-      "estimatedTokens": 68942,
-      "rows": 2894,
-      "columns": 9,
-      "sizeBytes": 275672,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 122931,
-        "gpt-5.4-mini": 122931,
-        "gemini-3.1-flash-lite": 175926,
-        "gemini-3.1-pro-preview": 175926,
-        "claude-opus-4-7": 170247,
-        "claude-sonnet-4-6": 135328
-      },
-      "maxLibraryPromptTokens": 175926,
-      "dateRange": {
-        "column": "sample_date",
-        "start": "2023-12-03",
-        "end": "2025-06-28"
-      }
-    },
-    "speaker_hcp_activity.csv": {
-      "estimatedTokens": 151203,
-      "rows": 29310,
-      "columns": 3,
-      "sizeBytes": 604707,
-      "libraryPromptTokensByModel": {
-        "gpt-5.5": 295795,
-        "gpt-5.4-mini": 295795,
-        "gemini-3.1-flash-lite": 604727,
-        "gemini-3.1-pro-preview": 604727,
-        "claude-opus-4-7": 295833,
-        "claude-sonnet-4-6": 295804
-      },
-      "maxLibraryPromptTokens": 604727
-    },
-    "paidsearch_activity.csv": {
-      "estimatedTokens": 161951,
-      "rows": 5972,
-      "columns": 9,
-      "sizeBytes": 647702,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 476138,
-        "claude-sonnet-4-6": 407152,
-        "gpt-5.5": 345862,
-        "gpt-5.4-mini": 345862,
-        "gemini-3.1-flash-lite": 402708,
-        "gemini-3.1-pro-preview": 402708
-      },
-      "maxLibraryPromptTokens": 476138,
-      "dateRange": {
-        "column": "date",
-        "start": "2024-04-26",
-        "end": "2024-06-05"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "date",
-        "timeFrame": {
-          "start": "2024-04-26",
-          "end": "2024-06-05"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 111264,
-          "sizeBytes": 11745913,
-          "estimatedTokens": 2936504
-        }
-      }
-    },
-    "paidsocial_activity.csv": {
-      "estimatedTokens": 136597,
-      "rows": 1601,
-      "columns": 24,
-      "sizeBytes": 546283,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 466541,
-        "claude-sonnet-4-6": 398045,
-        "gpt-5.5": 311833,
-        "gpt-5.4-mini": 311833,
-        "gemini-3.1-flash-lite": 380385,
-        "gemini-3.1-pro-preview": 380385
-      },
-      "maxLibraryPromptTokens": 466541,
-      "dateRange": {
-        "column": "date",
-        "start": "2024-05-07",
-        "end": "2024-05-19"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "date",
-        "timeFrame": {
-          "start": "2024-05-07",
-          "end": "2024-05-19"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 68010,
-          "sizeBytes": 23340931,
-          "estimatedTokens": 5835259
-        }
-      }
-    },
-    "digitalmedia_activity.csv": {
-      "estimatedTokens": 89239,
-      "rows": 906,
-      "columns": 17,
-      "sizeBytes": 356886,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 204449,
-        "claude-sonnet-4-6": 160418,
-        "gpt-5.5": 134814,
-        "gpt-5.4-mini": 134814,
-        "gemini-3.1-flash-lite": 171233,
-        "gemini-3.1-pro-preview": 171233
-      },
-      "maxLibraryPromptTokens": 204449,
-      "dateRange": {
-        "column": "date",
-        "start": "2024-03-30",
-        "end": "2024-03-30"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "date",
-        "timeFrame": {
-          "start": "2024-03-30",
-          "end": "2024-03-30"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 346962,
-          "sizeBytes": 146069441,
-          "estimatedTokens": 36512961
-        }
-      }
-    },
-    "claims_processing_activity.csv": {
-      "estimatedTokens": 209785,
-      "rows": 16268,
-      "columns": 4,
-      "sizeBytes": 839024,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 447129,
-        "claude-sonnet-4-6": 375509,
-        "gpt-5.5": 341706,
-        "gpt-5.4-mini": 341706,
-        "gemini-3.1-flash-lite": 600570,
-        "gemini-3.1-pro-preview": 600570
-      },
-      "maxLibraryPromptTokens": 600570,
-      "dateRange": {
-        "column": "datetime_status",
-        "start": "2025-02-14",
-        "end": "2025-02-22"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "datetime_status",
-        "timeFrame": {
-          "start": "2025-02-14",
-          "end": "2025-02-22"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 749176,
-          "sizeBytes": 38625060,
-          "estimatedTokens": 9656294
-        }
-      }
-    },
-    "claims_status.csv": {
-      "estimatedTokens": 195678,
-      "rows": 7138,
-      "columns": 12,
-      "sizeBytes": 782622,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 462130,
-        "claude-sonnet-4-6": 417256,
-        "gpt-5.5": 386001,
-        "gpt-5.4-mini": 386001,
-        "gemini-3.1-flash-lite": 612885,
-        "gemini-3.1-pro-preview": 612885
-      },
-      "maxLibraryPromptTokens": 612885,
-      "dateRange": {
-        "column": "datetime_start",
-        "start": "2025-01-27",
-        "end": "2025-02-16"
-      },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "datetime_start",
-        "timeFrame": {
-          "start": "2025-01-27",
-          "end": "2025-02-16"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 139137,
-          "sizeBytes": 15239952,
-          "estimatedTokens": 3810011
-        }
-      }
-    },
-    "dim_patient.csv": {
-      "estimatedTokens": 203685,
-      "rows": 10551,
+    "patient.csv": {
+      "estimatedTokens": 53769,
+      "rows": 2736,
       "columns": 13,
-      "sizeBytes": 814648,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 499982,
-        "claude-sonnet-4-6": 448267,
-        "gpt-5.5": 412035,
-        "gpt-5.4-mini": 412035,
-        "gemini-3.1-flash-lite": 552271,
-        "gemini-3.1-pro-preview": 552271
+      "sizeBytes": 214995,
+      "dateRange": {
+        "column": "next_due_date",
+        "start": "2024-05-01",
+        "end": "2025-12-26"
       },
-      "maxLibraryPromptTokens": 552271,
-      "truncation": {
-        "strategy": "row-cap",
-        "budgetTokens": 500000,
-        "dateColumn": null,
-        "timeFrame": null,
-        "keyRange": null,
-        "full": {
-          "rows": 294917,
-          "sizeBytes": 21622757,
-          "estimatedTokens": 5405712
-        }
-      }
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 136377,
+        "claude-sonnet-4-6": 121975,
+        "gpt-5.5": 109902,
+        "gemini-3.1-flash-lite": 154227,
+        "gemini-3.1-pro-preview": 154227
+      },
+      "maxLibraryPromptTokens": 154227
     },
-    "hcp_prescribing_activity.csv": {
-      "estimatedTokens": 200951,
-      "rows": 9352,
-      "columns": 11,
-      "sizeBytes": 803693,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 485069,
-        "claude-sonnet-4-6": 417133,
-        "gpt-5.5": 392655,
-        "gpt-5.4-mini": 392655,
-        "gemini-3.1-flash-lite": 573050,
-        "gemini-3.1-pro-preview": 573050
-      },
-      "maxLibraryPromptTokens": 573050,
+    "rx.csv": {
+      "estimatedTokens": 81502,
+      "rows": 4210,
+      "columns": 10,
+      "sizeBytes": 325911,
       "dateRange": {
         "column": "date_submitted",
-        "start": "2025-03-05",
-        "end": "2025-03-13"
+        "start": "2024-07-01",
+        "end": "2025-06-30"
       },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "date_submitted",
-        "timeFrame": {
-          "start": "2025-03-05",
-          "end": "2025-03-13"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 388830,
-          "sizeBytes": 33354377,
-          "estimatedTokens": 8338622
-        }
-      }
-    },
-    "hcp_specialty_zip.csv": {
-      "estimatedTokens": 210534,
-      "rows": 21676,
-      "columns": 7,
-      "sizeBytes": 842034,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 499983,
-        "claude-sonnet-4-6": 470550,
-        "gpt-5.5": 430626,
-        "gpt-5.4-mini": 430626,
-        "gemini-3.1-flash-lite": 799121,
-        "gemini-3.1-pro-preview": 799121
+        "claude-opus-4-7": 200103,
+        "claude-sonnet-4-6": 173380,
+        "gpt-5.5": 158442,
+        "gemini-3.1-flash-lite": 241419,
+        "gemini-3.1-pro-preview": 241419
       },
-      "maxLibraryPromptTokens": 799121,
-      "truncation": {
-        "strategy": "row-cap",
-        "budgetTokens": 500000,
-        "dateColumn": null,
-        "timeFrame": null,
-        "keyRange": null,
-        "full": {
-          "rows": 491109,
-          "sizeBytes": 19078784,
-          "estimatedTokens": 4769721
-        }
-      }
+      "maxLibraryPromptTokens": 241419
     },
-    "sales_rep_call_activity.csv": {
-      "estimatedTokens": 195447,
-      "rows": 3808,
+    "claims.csv": {
+      "estimatedTokens": 38359,
+      "rows": 1033,
       "columns": 17,
-      "sizeBytes": 781681,
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 472881,
-        "claude-sonnet-4-6": 369075,
-        "gpt-5.5": 311947,
-        "gpt-5.4-mini": 311947,
-        "gemini-3.1-flash-lite": 410674,
-        "gemini-3.1-pro-preview": 410674
+      "sizeBytes": 153361,
+      "dateRange": {
+        "column": "received_date",
+        "start": "2024-07-01",
+        "end": "2025-06-30"
       },
-      "maxLibraryPromptTokens": 472881,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 93033,
+        "claude-sonnet-4-6": 85846,
+        "gpt-5.5": 78928,
+        "gemini-3.1-flash-lite": 127630,
+        "gemini-3.1-pro-preview": 127630
+      },
+      "maxLibraryPromptTokens": 127630
+    },
+    "rep_calls.csv": {
+      "estimatedTokens": 27365,
+      "rows": 793,
+      "columns": 12,
+      "sizeBytes": 109371,
       "dateRange": {
         "column": "call_date",
-        "start": "2024-08-24",
-        "end": "2024-09-06"
+        "start": "2024-07-01",
+        "end": "2025-06-20"
       },
-      "truncation": {
-        "strategy": "date-window",
-        "budgetTokens": 500000,
-        "dateColumn": "call_date",
-        "timeFrame": {
-          "start": "2024-08-24",
-          "end": "2024-09-06"
-        },
-        "keyRange": null,
-        "full": {
-          "rows": 141019,
-          "sizeBytes": 28883497,
-          "estimatedTokens": 7220900
-        }
-      }
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 65285,
+        "claude-sonnet-4-6": 52218,
+        "gpt-5.5": 47118,
+        "gemini-3.1-flash-lite": 62431,
+        "gemini-3.1-pro-preview": 62431
+      },
+      "maxLibraryPromptTokens": 65285
+    },
+    "samples.csv": {
+      "estimatedTokens": 274,
+      "rows": 13,
+      "columns": 7,
+      "sizeBytes": 1018,
+      "dateRange": {
+        "column": "sample_date",
+        "start": "2024-08-20",
+        "end": "2025-06-16"
+      },
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 651,
+        "claude-sonnet-4-6": 544,
+        "gpt-5.5": 498,
+        "gemini-3.1-flash-lite": 739,
+        "gemini-3.1-pro-preview": 739
+      },
+      "maxLibraryPromptTokens": 739
+    },
+    "email.csv": {
+      "estimatedTokens": 8964,
+      "rows": 265,
+      "columns": 8,
+      "sizeBytes": 35772,
+      "dateRange": {
+        "column": "sent_date",
+        "start": "2024-07-07",
+        "end": "2025-02-23"
+      },
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 19347,
+        "claude-sonnet-4-6": 15140,
+        "gpt-5.5": 13300,
+        "gemini-3.1-flash-lite": 17781,
+        "gemini-3.1-pro-preview": 17781
+      },
+      "maxLibraryPromptTokens": 19347
+    },
+    "speaker_events.csv": {
+      "estimatedTokens": 2183,
+      "rows": 257,
+      "columns": 4,
+      "sizeBytes": 8638,
+      "dateRange": {
+        "column": "event_date",
+        "start": "2024-07-06",
+        "end": "2025-06-29"
+      },
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 5667,
+        "claude-sonnet-4-6": 4426,
+        "gpt-5.5": 4063,
+        "gemini-3.1-flash-lite": 5553,
+        "gemini-3.1-pro-preview": 5553
+      },
+      "maxLibraryPromptTokens": 5667
+    },
+    "speaker_attendance.csv": {
+      "estimatedTokens": 234,
+      "rows": 51,
+      "columns": 2,
+      "sizeBytes": 829,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 479,
+        "claude-sonnet-4-6": 452,
+        "gpt-5.5": 445,
+        "gemini-3.1-flash-lite": 849,
+        "gemini-3.1-pro-preview": 849
+      },
+      "maxLibraryPromptTokens": 849
+    },
+    "paid_media_weekly.csv": {
+      "estimatedTokens": 15337,
+      "rows": 1146,
+      "columns": 9,
+      "sizeBytes": 61247,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 36380,
+        "claude-sonnet-4-6": 31300,
+        "gpt-5.5": 27501,
+        "gemini-3.1-flash-lite": 40715,
+        "gemini-3.1-pro-preview": 40715
+      },
+      "maxLibraryPromptTokens": 40715
+    },
+    "website_daily.csv": {
+      "estimatedTokens": 2960,
+      "rows": 365,
+      "columns": 5,
+      "sizeBytes": 11737,
+      "dateRange": {
+        "column": "date",
+        "start": "2024-07-01",
+        "end": "2025-06-30"
+      },
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 7000,
+        "claude-sonnet-4-6": 6970,
+        "gpt-5.5": 6962,
+        "gemini-3.1-flash-lite": 11728,
+        "gemini-3.1-pro-preview": 11728
+      },
+      "maxLibraryPromptTokens": 11728
+    },
+    "copay_weekly.csv": {
+      "estimatedTokens": 203,
+      "rows": 49,
+      "columns": 2,
+      "sizeBytes": 714,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 514,
+        "claude-sonnet-4-6": 490,
+        "gpt-5.5": 484,
+        "gemini-3.1-flash-lite": 733,
+        "gemini-3.1-pro-preview": 733
+      },
+      "maxLibraryPromptTokens": 733
+    },
+    "marketing_cost_monthly.csv": {
+      "estimatedTokens": 1662,
+      "rows": 228,
+      "columns": 4,
+      "sizeBytes": 6538,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 4153,
+        "claude-sonnet-4-6": 3629,
+        "gpt-5.5": 3334,
+        "gemini-3.1-flash-lite": 5166,
+        "gemini-3.1-pro-preview": 5166
+      },
+      "maxLibraryPromptTokens": 5166
     }
+  },
+  "fileSeparatorTokens": {
+    "claude-opus-4-7": 14,
+    "claude-sonnet-4-6": 10,
+    "gpt-5.5": 12,
+    "gemini-3.1-flash-lite": 5,
+    "gemini-3.1-pro-preview": 5
   }
 }

@@ -1,0 +1,794 @@
+call_id,npi,call_date,sales_type,call_type,call_activity_type,detailed_products,sales_rep,sales_rep_id,has_datasheet,has_poster,has_checklist
+a04Qk0000036LHl,5801549896,2024-07-01,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Philip Cannon,325772,0,0,0
+a04Qk0000036oMz,9281467506,2024-07-01,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram,Sophia Johnson,204837,0,0,1
+a04Qk0000036q0b,8973249585,2024-07-01,Field,Detail Only,Office Visit (no prescriber contact),XR-ODT|Zemlora,Timothy Romero,226882,0,0,1
+a04Qk0000038ilJ,1858749035,2024-07-04,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Michael Powell,813536,0,0,0
+a04Qk0000038jZJ,0966923101,2024-07-04,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Debra Davidson,391704,1,0,0
+a04Qk0000039SmX,1560760274,2024-07-05,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sierra Johnson,584714,0,1,0
+a04Qk000003BdSX,8945020632,2024-07-05,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Anna Henderson,379946,0,0,1
+a04Qk000003Bmvd,3275005368,2024-07-05,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Sabrina Austin,853305,1,0,0
+a04Qk000003CIAj,7671694089,2024-07-05,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Rebecca Jackson,623481,1,0,1
+a04Qk000003BTci,1996971356,2024-07-06,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Crystal Johnson,330283,1,1,1
+a04Qk000003BYPd,7919253536,2024-07-06,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa,Larry Dixon,340174,0,1,0
+a04Qk000003BwDR,4420143823,2024-07-06,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Brandy Chavez,299448,0,0,1
+a04Qk000003C8GD,0966923101,2024-07-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Elizabeth Fowler,944962,0,0,1
+a04Qk000003D16E,4309983158,2024-07-07,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram,Anthony Harmon,115474,1,1,0
+a04Qk000003Dij3,2988986690,2024-07-07,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Angel Perry,377746,0,0,0
+a04Qk000003DiuL,1858749035,2024-07-07,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Ashley Waller,905635,0,0,1
+a04Qk000003Ehcs,5903152652,2024-07-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jason Powell,169403,0,0,0
+a04Qk000003EEW2,3471726047,2024-07-08,Field,Detail Only,Virtual Call,XR-ODT|Zemlora,Brian Ramirez,542417,0,0,1
+a04Qk000003GFe6,1320351434,2024-07-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sharon Cochran,383060,0,0,1
+a04Qk000003GKvY,5473918992,2024-07-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Renee Bruce,794022,0,0,1
+a04Qk000003GOfm,3591849833,2024-07-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Tommy Walter,127824,1,0,1
+a04Qk000003Gpfy,0722522312,2024-07-11,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Tammie Bright,446479,1,0,1
+a04Qk000003H5RN,7005926827,2024-07-11,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Aimee Montoya,482554,1,1,0
+a04Qk000002Pbkp,4065948754,2024-07-12,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Mike Allen,996865,0,1,1
+a04Qk000003Hxl7,8313970090,2024-07-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Anthony Rodriguez,671412,0,0,0
+a04Qk000003IWNv,5873557678,2024-07-12,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,0,1,1
+a04Qk000003JYNe,8231099428,2024-07-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,James Padilla,994141,1,0,1
+a04Qk000003JYp3,9281467506,2024-07-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Tricia Valencia,571029,0,0,1
+a04Qk000003J8kx,6043245161,2024-07-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Richard Henson,864544,1,1,1
+a04Qk000003JRxF,1471204659,2024-07-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Debra White,262316,0,0,0
+a04Qk000003JUAL,6426425560,2024-07-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Gina Moore,246316,0,0,1
+a04Qk000003JWbx,2069737897,2024-07-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Anna Henderson,379946,0,1,1
+a04Qk000003Jq9F,7764791578,2024-07-13,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Robert Harrison,465962,0,0,1
+a04Qk000003JuG5,7782712222,2024-07-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Connor West,230889,0,0,1
+a04Qk000003JwrO,5933844700,2024-07-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Joanna Pacheco,648177,0,0,1
+a04Qk000003KFcH,3275005368,2024-07-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Lauren Daniels,838797,1,0,1
+a04Qk000003KG8X,5084021603,2024-07-13,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Megan Orr,694731,1,0,0
+a04Qk000003Lkm5,5839719484,2024-07-14,Field,Detail Only,Virtual Call,Neurexa|RxProgram,Mr. Andrew Foster,152578,0,0,0
+a04Qk000003LsN3,1858749035,2024-07-14,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Angie Henderson,126225,1,0,0
+a04Qk000003N9NR,0902824860,2024-07-14,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Christine Wright,660086,0,0,1
+a04Qk000003OePC,2663526933,2024-07-18,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Michael Mitchell,515011,0,1,1
+a04Qk000003Oi4b,6359203655,2024-07-18,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Derek Zuniga,131244,0,1,1
+a04Qk000003OoYD,5839719484,2024-07-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Denise Mccann,665579,1,1,1
+a04Qk000003OzqE,3817045042,2024-07-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Dr. William Warren,492077,0,0,1
+a04Qk000003PClp,4309983158,2024-07-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Theresa Williams,989921,0,0,1
+a04Qk000003QGQn,1460932506,2024-07-19,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram,Brian Lee,899550,0,1,1
+a04Qk000003QKhJ,0334787745,2024-07-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jamie Arnold,876646,0,0,0
+a04Qk000003QMw2,1320351434,2024-07-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeremy Reed,698782,1,0,0
+a04Qk000003QORZ,2194724179,2024-07-19,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Rodney Morales,439902,0,1,0
+a04Qk000003T0fd,5903152652,2024-07-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Renee Bruce,794022,0,0,1
+a04Qk000003RQBB,8942697513,2024-07-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Shannon Jones,460663,0,0,1
+a04Qk000003S5Sr,0898030635,2024-07-20,Field,Detail with Sample,Face-to-Face with HCP,Norexel,Cameron Parker,765822,0,0,1
+a04Qk000003SChF,4863985556,2024-07-20,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Erin Edwards,520651,1,0,0
+a04Qk000003Sv6T,5801549896,2024-07-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kathleen Moran,781446,1,0,1
+a04Qk000003TzSz,2951735899,2024-07-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Richard Henson,864544,1,0,0
+a04Qk000003UIVd,3591849833,2024-07-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Cassandra Gaines,895667,0,0,0
+a04Qk000003UJY9,3394312375,2024-07-21,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Cassandra Gaines,895667,1,0,1
+a04Qk000003VLUf,4224755933,2024-07-22,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Brett Burns,246991,1,1,1
+a04Qk000003Vwve,7238247225,2024-07-22,Field,Detail Only,Virtual Call,Norexel,Parker Cain,923267,0,0,0
+a04Qk000003VzTi,9479016183,2024-07-22,Field,Detail Only,Virtual Call,Norexel,Rodney Morales,439902,1,0,1
+a04Qk000003WlQH,1560760274,2024-07-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Matthew Moore,842225,1,1,0
+a04Qk000003XPnV,1919532208,2024-07-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Aimee Turner,712554,0,0,0
+a04Qk000003YgG4,1320351434,2024-07-26,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Craig Morrison,225710,0,1,1
+a04Qk000003YjPC,8231099428,2024-07-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Courtney Rodriguez,921414,1,0,1
+a04Qk000003YkgD,9281467506,2024-07-26,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Lisa Hunter,712024,0,0,1
+a04Qk000003YqDl,9367009302,2024-07-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Rebecca Valencia,279451,0,1,1
+a04Qk000003Ysp3,2194724179,2024-07-26,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Alexander Collins,663054,1,0,1
+a04Qk000003XkNL,9036775682,2024-07-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Cheyenne Horton,246413,1,0,1
+a04Qk000003aImH,5903152652,2024-07-27,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Charles Shah,360735,0,0,1
+a04Qk000003aahZ,9479016183,2024-07-27,Field,Detail Only,Virtual Call,Norexel,Joanna Pacheco,648177,1,0,1
+a04Qk000003aakn,7238247225,2024-07-27,Field,Detail Only,Virtual Call,Norexel,Craig Morrison,225710,0,0,0
+a04Qk000003accv,9479016183,2024-07-27,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Victor Baker,913694,0,0,1
+a04Qk000003aeA5,1996971356,2024-07-27,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Ashley Hicks,808011,0,0,0
+a04Qk000003apIQ,2988986690,2024-07-27,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Joseph Coleman,769987,0,0,0
+a04Qk000003aqso,8304615249,2024-07-27,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Gabrielle Davis,872246,1,0,1
+a04Qk000003arld,7005926827,2024-07-27,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Robert Montgomery,992697,1,0,0
+a04Qk000003ai5d,2951735899,2024-07-28,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Linda Smith,564656,0,0,1
+a04Qk000003bdNF,2112870144,2024-07-28,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa,Jordan Bates,179046,1,0,1
+a04Qk000003c6M1,4933255102,2024-07-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeffery Ortega,509386,0,0,0
+a04Qk000003dbyt,6417716974,2024-08-01,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Christopher Bass,766563,0,0,1
+a04Qk000003dzY9,8296714027,2024-08-01,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Susan Turner,214576,0,0,0
+a04Qk000003f6e1,5431247263,2024-08-02,Virtual,Detail Only,Phone Call with Office Staff,Norexel,Alyssa Long,725380,0,0,1
+a04Qk000003f6ir,5431247263,2024-08-02,Virtual,Detail Only,Fax to HCP Office,Norexel,John Daniel,865179,0,0,1
+a04Qk000003fW3q,5473918992,2024-08-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Aaron Wise,835911,0,0,1
+a04Qk000003fWzt,7782712222,2024-08-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Helen Jones,430776,0,0,1
+a04Qk000003hXQQ,1919532208,2024-08-02,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Romero,185965,0,0,0
+a04Qk000003gzBr,2874097012,2024-08-03,Virtual,Detail Only,Phone Call with Office Staff,Norexel,Jamie Walton,724834,0,1,0
+a04Qk000003h8bh,2874097012,2024-08-03,Virtual,Detail Only,Phone Call with Clinical Staff,Norexel,Joann Ferguson,238890,0,0,1
+a04Qk000003h8i9,2874097012,2024-08-03,Virtual,Detail Only,Fax to HCP Office,Neurexa|Norexel|RxProgram,Cassandra Gaines,895667,1,0,1
+a04Qk000003hHiE,5431247263,2024-08-03,Virtual,Detail Only,Phone Call with Office Staff,Norexel,Sierra Johnson,584714,1,0,1
+a04Qk000003hQK5,8986072285,2024-08-03,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Jason Powell,169403,0,0,0
+a04Qk000003is2z,8012846944,2024-08-04,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Charles Lester,202664,0,0,1
+a04Qk000003j301,2874097012,2024-08-04,Virtual,Detail Only,Phone Call with Office Staff,Norexel,Margaret Hawkins DDS,343962,0,0,1
+a04Qk000003kLfd,2015333340,2024-08-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Rebecca Henderson,539898,1,0,1
+a04Qk000003kM0b,0209607429,2024-08-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Lisa Allen,324643,0,1,1
+a04Qk000003hRJN,1560760274,2024-08-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Angie Henderson,126225,0,0,0
+a04Qk000003kAqf,3394312375,2024-08-05,Field,Detail Only,Virtual Call with HCP,Trivaxa|Zemlora,Anna Henderson,379946,0,0,0
+a04Qk000003ms9H,8139436896,2024-08-08,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,James Padilla,994141,0,0,0
+a04Qk000003nNcs,5801549896,2024-08-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brenda Wright,398830,0,0,0
+a04Qk000003mZ1l,4309983158,2024-08-09,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram,Anthony Rodriguez,671412,0,0,0
+a04Qk000003nZcP,9479016183,2024-08-09,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Adam Burgess,627276,0,0,1
+a04Qk000003pKnl,0334787745,2024-08-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,April Frost,133659,0,0,0
+a04Qk000003ptf4,9367009302,2024-08-10,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Jeremy Dalton,972064,1,0,0
+a04Qk000003puxi,9479016183,2024-08-10,Field,Detail Only,Virtual Call,Norexel,Brian Lee,899550,0,0,1
+a04Qk000003pxif,7238247225,2024-08-10,Field,Detail Only,Virtual Call,Norexel,Katie Suarez,642717,0,0,1
+a04Qk000003q93t,5933844700,2024-08-10,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Edward Burgess,544154,1,0,1
+a04Qk000003r0kw,9281467506,2024-08-10,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Pamela Boyd,479580,0,0,0
+a04Qk000003r8lh,8231099428,2024-08-10,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Amanda Jones,132938,0,0,1
+a04Qk000003qFu5,6426425560,2024-08-11,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Michael Bradshaw,182582,0,1,1
+a04Qk000003rXdd,7764791578,2024-08-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sierra Johnson,584714,0,0,0
+a04Qk000003sm17,1560760274,2024-08-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,David Douglas Jr.,358607,0,0,1
+a04Qk000003t1WP,9224283245,2024-08-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Steve Sanchez,910620,0,1,0
+a048Z00000u2aFc,8986072285,2024-08-16,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Tricia Valencia,571029,1,0,1
+a04Qk000003v0Xp,5873557678,2024-08-16,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Madison Poole,555884,1,1,1
+a04Qk000003wSYT,9224283245,2024-08-16,Field,Detail Only,Office Visit (no prescriber contact),XR-ODT|Zemlora,Tanya Kim,310922,0,0,1
+a04Qk000003wUyU,4224755933,2024-08-16,Field,Detail Only,Virtual Call with HCP,XR-ODT|Zemlora,Matthew Moore,842225,0,0,1
+a04Qk000003wqxO,3635408476,2024-08-16,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jonathan Peterson,216970,0,0,0
+a04Qk000003wu9l,1919532208,2024-08-16,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Courtney Rodriguez,921414,0,1,1
+a04Qk000003x4Yv,3817045042,2024-08-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jasmin Alvarado,341292,0,0,0
+a04Qk000003v0sn,9479016183,2024-08-17,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Ryan Rosales,559469,1,0,0
+a04Qk000003y3vl,4309983158,2024-08-17,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Holly Farmer,682765,0,0,1
+a04Qk000003yLW5,3542325523,2024-08-17,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Gary Jackson,171262,0,0,1
+a04Qk000003yUhR,1647686625,2024-08-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Bryan Gomez,399105,0,0,0
+a04Qk000003vIWL,2180873302,2024-08-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kathy Rivas,549245,0,1,1
+a04Qk0000041Sj7,3275005368,2024-08-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,James Brown,759176,0,1,0
+a04Qk0000042nNK,0334787745,2024-08-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michelle Evans,380746,0,0,1
+a04Qk00000437yk,7782712222,2024-08-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Darlene Miller,590785,0,0,1
+a04Qk0000043aXi,7764791578,2024-08-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Lisa Allen,324643,0,0,1
+a04Qk0000043cxh,5801549896,2024-08-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kimberly Nguyen,324130,0,0,1
+a04Qk00000474Kj,1996971356,2024-08-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,George Harper,350280,0,0,1
+a04Qk0000044P5a,1320351434,2024-08-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,William Barrett,595948,0,0,1
+a04Qk0000044QZV,8506545487,2024-08-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Kevin Oconnor,471507,0,0,0
+a04Qk0000044qov,5839719484,2024-08-23,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Maria Jones,378517,0,0,1
+a04Qk0000044sKU,0902824860,2024-08-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Brittney Phillips,301629,0,0,1
+a04Qk0000044X4j,8296714027,2024-08-24,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Ralph Anderson,176819,0,0,1
+a04Qk0000045n4D,1560760274,2024-08-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Gerald Hensley,662275,0,1,1
+a04Qk0000045rEH,7406951247,2024-08-24,Field,Detail Only,Face-to-Face with HCP,XR-ODT|Zemlora,Maria Parker,551989,0,0,0
+a04Qk0000046FTV,8231099428,2024-08-24,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Samantha Garcia,407757,0,0,0
+a04Qk0000046Fi1,9281467506,2024-08-24,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Krista Gibson,543692,0,1,1
+a04Qk0000048Cxm,5903152652,2024-08-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Nicole Herring,680099,0,0,0
+a04Qk0000047MeE,3394312375,2024-08-25,Field,Detail Only,Virtual Call with HCP,XR-ODT|Zemlora,Victoria Larson,883300,1,1,1
+a04Qk0000048UOP,5473918992,2024-08-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Christopher Parker,955662,0,0,0
+a04Qk0000048Pwb,4933255102,2024-08-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,David Martinez,738551,0,0,0
+a04Qk000004AQwb,2728316409,2024-08-29,Field,Detail Only,Virtual Call,Neurexa|RxProgram,Katie Suarez,642717,0,0,1
+a04Qk000004AYCb,7764791578,2024-08-29,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Joanna Pacheco,648177,1,0,1
+a04Qk000004Al9p,5933844700,2024-08-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Brian Smith,184002,1,0,1
+a04Qk000004AwV3,6981113444,2024-08-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Benjamin Smith,160738,0,0,1
+a04Qk000004B2gv,3591849833,2024-08-29,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Justin Baker,850800,0,0,1
+a04Qk000004Byxp,1540489160,2024-08-30,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Moore,668532,0,0,0
+a04Qk000004C3kc,4933255102,2024-08-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Angie Henderson,126225,0,1,1
+a04Qk000004ChV7,5242516456,2024-08-30,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Julian Conner,692683,1,0,0
+a04Qk000004Alxp,7238247225,2024-09-01,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,John Bishop,376183,0,1,0
+a04Qk000004DJ5l,2951735899,2024-09-01,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Zachary Hicks,835392,0,0,1
+a04Qk000004DLVl,1537731149,2024-09-01,Field,Detail Only,Virtual Call,XR-ODT|Zemlora,Brent Jordan,145561,1,0,1
+a04Qk000004DT9K,2194724179,2024-09-01,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Susan Murray MD,804314,0,1,1
+a04Qk000004DlZt,1959406163,2024-09-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Ryan Munoz,207473,0,0,0
+a04Qk000004EEGx,9358808942,2024-09-02,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Aimee Turner,712554,1,0,1
+a04Qk000004EXjN,7949701603,2024-09-02,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Lisa Archer,974628,1,0,1
+a04Qk000004EroX,5431247263,2024-09-02,Virtual,Detail Only,Phone Call with Clinical Staff,Norexel,Anthony Harmon,115474,1,0,0
+a04Qk000004FvTV,7005926827,2024-09-03,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Ryan Gonzalez,595631,1,1,0
+a04Qk000004GwAc,6426425560,2024-09-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Cameron Fisher,321231,0,0,1
+a04Qk000004Hemk,9281467506,2024-09-06,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Ashley Waller,905635,0,0,1
+a04Qk000004HlLB,8231099428,2024-09-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jake Campbell,429445,1,0,0
+a04Qk000004Iole,1320351434,2024-09-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Cheyenne Horton,246413,0,0,0
+a04Qk000004JcAY,8506545487,2024-09-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Zachary Hicks,835392,1,0,0
+a04Qk000004JjLh,1471204659,2024-09-07,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Sierra Johnson,584714,0,0,1
+a04Qk000004KrDx,5903152652,2024-09-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brandy Chavez,299448,0,1,1
+a04Qk000004Kb2j,6665082551,2024-09-08,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Joseph Knight,801474,0,1,1
+a04Qk000004KcoP,1560760274,2024-09-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeremy Dalton,972064,0,0,0
+a04Qk000004LZuv,7782712222,2024-09-08,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Denise Jacobs,472528,0,0,0
+a04Qk000004Mkeb,9036775682,2024-09-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Allison Smith,666847,0,0,1
+a04Qk000004C8CP,3591849833,2024-09-09,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Mary Marshall,322955,1,0,0
+a04Qk000004MWLV,0902824860,2024-09-09,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Scott Thomas,153045,0,1,0
+a04Qk000004Musq,7782712222,2024-09-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Tina Sanders,887352,1,0,0
+a04Qk000004NPqP,2951735899,2024-09-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Christopher Bass,766563,0,0,1
+a04Qk000004NaZx,5431247263,2024-09-10,Field,Detail with Sample,Face-to-Face with HCP,Norexel,Daniel Baker,391476,0,0,1
+a04Qk000004Nxeb,7005926827,2024-09-10,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Sophia Johnson,204837,1,0,1
+a04Qk000004PQbJ,3817045042,2024-09-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kelly Donovan,183667,1,0,0
+a04Qk000004PVKr,4309983158,2024-09-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Gina Moore,246316,0,0,0
+a04Qk000004Q550,3275005368,2024-09-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Zachary Ferrell,498591,1,0,1
+a04Qk000004Q7un,5473918992,2024-09-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Lauren Daniels,838797,0,0,0
+a04Qk000004QBDd,1540489160,2024-09-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Laura Roberts,172574,0,1,0
+a04Qk000004Tsh3,4862161942,2024-09-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Donna Landry,736059,1,0,1
+a04Qk000004Riqg,6558314098,2024-09-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Joshua Cooke,654816,0,0,0
+a04Qk000004RnK8,9358808942,2024-09-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jamie Arnold,876646,1,1,1
+a04Qk000004Rt1K,2015333340,2024-09-14,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Paul Wilson,428838,1,0,0
+a04Qk000004Rujl,1540489160,2024-09-14,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Mrs. Kristen Reyes,559381,0,1,1
+a04Qk000004Secv,6043245161,2024-09-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jessica Garcia,174299,1,0,0
+a04Qk000004TMZ7,0898030635,2024-09-15,Field,Detail with Sample,Face-to-Face with HCP,Norexel,Christopher Parker,955662,0,1,1
+a04Qk000004TV1J,4420143823,2024-09-15,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Kirk Carter,352572,0,0,1
+a04Qk000004TZ8A,2180873302,2024-09-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Steve Sanchez,910620,0,0,0
+a04Qk000004ToaD,8304615249,2024-09-15,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Joel Williams,503457,1,1,0
+a04Qk000004UaRx,4058903917,2024-09-16,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Mrs. Kristen Reyes,559381,0,0,0
+a04Qk000004WaSf,9281467506,2024-09-16,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Dr. Paul Morgan,156802,1,0,0
+a04Qk000004WaUH,8231099428,2024-09-16,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Michael Lewis,733052,1,0,0
+a04Qk000004XzvG,6207141547,2024-09-20,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa,Madison Weber,723398,0,0,1
+a04Qk000004Y7Pl,5903152652,2024-09-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Steve Sanchez,910620,0,0,1
+a04Qk000004YU7s,9479016183,2024-09-20,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Brett Burns,246991,0,0,1
+a04Qk000004Yptp,5699424927,2024-09-20,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Ashley Waller,905635,0,0,0
+a04Qk000004ZFI1,6426425560,2024-09-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Paula Bradley,871476,0,0,0
+a04Qk000004bn5t,1560760274,2024-09-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Steve Sanchez,910620,1,0,0
+a04Qk000004cEsT,1858749035,2024-09-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jennifer Collins,723939,0,0,1
+a04Qk000004dVBK,1320351434,2024-09-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Angelica Tucker,263032,0,0,0
+a04Qk000004dkNF,8506545487,2024-09-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kimberly Gibson,454508,0,0,1
+a04Qk000004dOOL,1959406163,2024-09-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Dr. Paul Morgan,156802,1,1,0
+a04Qk000004doQs,5473918992,2024-09-23,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Lori Guerrero,189814,0,1,1
+a04Qk000004dvvN,8304615249,2024-09-23,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Nicole Herring,680099,1,0,1
+a04Qk000004ecDx,2951735899,2024-09-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Victor Taylor,806073,0,0,1
+a04Qk000004j1Aa,9367009302,2024-09-28,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Stephanie Byrd,858490,0,1,1
+a04Qk000004jLUD,2728316409,2024-09-28,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Jesse Perez,497382,0,0,0
+a04Qk000004jOv7,5431247263,2024-09-28,Field,Detail Only,Face-to-Face with HCP,Norexel|Zemlora,Jeffrey Johnson,930555,0,0,0
+a04Qk000004jtaj,8262759690,2024-09-28,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Antonio Garcia,373432,1,0,0
+a04Qk000004jwdR,1919532208,2024-09-28,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Briana Murray,665427,0,0,0
+a04Qk000004mL34,4309983158,2024-09-28,Field,Detail Only,Virtual Call,Trivaxa-ODT,Olivia Harris,823378,0,0,1
+a04Qk000004lR5h,0334787745,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michael Bradshaw,182582,0,1,0
+a04Qk000004mOqa,6426425560,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Allison Hill,770487,0,0,0
+a04Qk000004nP9S,3471726047,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jessica Gross,265840,1,0,1
+a04Qk000004nT6b,5801549896,2024-09-30,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Yvonne Burns,335612,1,0,1
+a04Qk000004nTjJ,7919253536,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jordan Bates,179046,0,0,1
+a04Qk000004otBt,4120724099,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Mrs. Kristen Reyes,559381,0,1,1
+a04Qk000004p5hi,4933255102,2024-09-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Angelica Keith,854639,0,0,0
+a04Qk000004pFSX,0209607429,2024-10-01,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Sara Johnston,234628,0,0,0
+a04Qk000004qV3p,5240527535,2024-10-03,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Kimberly Nguyen,324130,0,0,1
+a04Qk000004qVBt,8591577526,2024-10-03,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Shane Henderson,452944,0,0,1
+a04Qk000004qq9u,3635408476,2024-10-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Brian Lee,899550,0,0,1
+a04Qk000004oaKY,6665082551,2024-10-04,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Julian Conner,692683,0,0,1
+a04Qk000004rq4c,8313970090,2024-10-04,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Tommy Walter,127824,1,0,1
+a04Qk000004rsHh,8591577526,2024-10-04,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Aimee Turner,712554,0,0,0
+a04Qk000004s5zi,0902824860,2024-10-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Allen Rosales,624902,1,1,1
+a04Qk000004tMAT,8986072285,2024-10-05,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Carlos Ryan,531071,0,0,0
+a04Qk000004uAYg,3542325523,2024-10-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Nichole Alvarez,197793,0,0,0
+a04Qk000004vHTF,2020520506,2024-10-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Helen Jones,430776,1,0,1
+a04Qk000004vL5R,1460932506,2024-10-06,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Sherri Baker,106814,0,0,0
+a04Qk000004vZLK,8231099428,2024-10-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Megan Young,338968,1,0,1
+a04Qk000004vbN7,9281467506,2024-10-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Kiara Mcintyre,589710,0,0,0
+a04Qk000004vwJV,1560760274,2024-10-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Matthew Moore,842225,0,0,1
+a04Qk000004yVrT,9479016183,2024-10-10,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Kerry Chavez DDS,520521,0,0,1
+a04Qk000004yf61,5699424927,2024-10-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Jason Stein,892495,0,0,1
+a04Qk000004yffV,0334787745,2024-10-10,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Joshua Perry,195325,0,1,1
+a04Qk000004zFRG,6255338390,2024-10-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Adam Burgess,627276,0,1,0
+a04Qk000004zILt,4748013667,2024-10-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kimberly Gutierrez,891952,1,1,1
+a04Qk000004zLMz,3542325523,2024-10-11,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,0,0,1
+a04Qk0000050YnW,1471204659,2024-10-11,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Jeffrey Johnson,930555,1,0,0
+a04Qk0000050f6k,4309983158,2024-10-11,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Laura Roberts,172574,1,0,1
+a04Qk0000050jyL,2015333340,2024-10-11,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Heather Fields,198907,0,1,1
+a04Qk0000051sTJ,7238247225,2024-10-12,Field,Detail Only,Office Visit (no prescriber contact),Norexel|Trivaxa|Zemlora,Jeremy Turner,749468,0,0,1
+a04Qk0000052T33,8986072285,2024-10-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Courtney Gonzalez,581141,0,0,1
+a04Qk0000052UWz,1333959620,2024-10-12,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,John Daniel,865179,1,0,0
+a04Qk0000052hkL,2988986690,2024-10-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Hannah Luna,346629,0,1,1
+a04Qk0000052kLd,1560760274,2024-10-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Glen Wood,707314,0,0,1
+a04Qk0000053NTT,4933255102,2024-10-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Margaret Coleman,704201,1,0,1
+a04Qk0000053cdl,1320351434,2024-10-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Chad Jones,751332,0,0,0
+a04Qk0000053cgz,8506545487,2024-10-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Theresa Williams,989921,0,0,0
+a04Qk0000053d0L,5903152652,2024-10-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Shannon Walker,821590,0,0,1
+a04Qk0000054cgX,2267178301,2024-10-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Brittney Phillips,301629,0,0,0
+a04Qk0000050bxa,5839719484,2024-10-14,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Isaiah Avila,865388,0,0,1
+a04Qk0000050jOr,3394312375,2024-10-14,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Daniel Wagner,877572,0,1,1
+a04Qk0000054ard,8969264441,2024-10-14,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Courtney Gonzalez,581141,0,0,0
+a04Qk0000054cjl,1996971356,2024-10-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,George Harper,350280,0,0,1
+a04Qk0000054ldO,5801549896,2024-10-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kimberly Gibson,454508,1,0,1
+a04Qk00000559hJ,4933255102,2024-10-14,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Elizabeth Kelley,852787,0,1,1
+a04Qk00000573Cn,7764791578,2024-10-17,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Angela Vaughn,379786,1,0,1
+a04Qk0000057Am9,7782712222,2024-10-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Jenna Larson,414569,1,0,1
+a04Qk0000057AuD,5473918992,2024-10-17,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Bryan Gomez,399105,0,0,0
+a04Qk00000591QD,0966923101,2024-10-17,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Victoria Larson,883300,0,0,1
+a04Qk00000572bh,5839719484,2024-10-18,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Mary Thompson,697347,0,1,1
+a04Qk00000572rp,3394312375,2024-10-18,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Tanner Mitchell DDS,299659,1,0,0
+a04Qk00000590Qv,1540489160,2024-10-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Elaine Brooks,392004,1,0,1
+a04Qk00000592sX,5962793058,2024-10-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Robin Young,523389,0,1,1
+a04Qk00000580cf,9479016183,2024-10-19,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,James Padilla,994141,0,0,0
+a04Qk0000059brv,5801549896,2024-10-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Joann Ferguson,238890,0,0,1
+a04Qk0000059lUf,4120724099,2024-10-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Brenda Hall,634277,1,0,1
+a04Qk0000059rNB,5903152652,2024-10-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Charles Schultz,328275,0,0,1
+a04Qk000005A5ml,8304615249,2024-10-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Ariana Jennings,392075,1,0,0
+a04Qk000005APv8,2988986690,2024-10-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Kimberly Nguyen,324130,0,0,0
+a04Qk000005AVak,0902824860,2024-10-19,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Elizabeth Kelley,852787,0,0,0
+a04Qk000002d5Ms,3591849833,2024-10-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Jeremy Sampson,292401,1,0,1
+a04Qk0000057Kjt,6558314098,2024-10-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jason Powell,169403,1,0,0
+a04Qk0000057LPp,8973249585,2024-10-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,George Harper,350280,0,0,1
+a04Qk000005AKdh,1996971356,2024-10-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sherri Baker,106814,0,1,0
+a04Qk000005D5rp,7764791578,2024-10-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Debra White,262316,0,0,1
+a04Qk000005De82,4933255102,2024-10-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Antonio Garcia,373432,0,0,0
+a04Qk000005EFIs,1959406163,2024-10-24,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Lisa Barnes,403445,0,0,1
+a04Qk000005ErrB,5473918992,2024-10-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Matthew Moore,842225,0,0,0
+a04Qk000005EsiP,7782712222,2024-10-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Anna Henderson,379946,0,0,1
+a04Qk000005EyhN,3275005368,2024-10-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Erica Alvarez,431737,0,0,1
+a04Qk000005EWl7,1647686625,2024-10-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Paul Castaneda,260265,0,1,0
+a04Qk000005EmOT,3542325523,2024-10-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Kristen Davis,518373,1,0,1
+a04Qk000005FTmp,6359203655,2024-10-25,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Daniel Wagner,877572,1,0,1
+a04Qk000005FbAr,2663526933,2024-10-25,Field,Detail Only,Virtual Call with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Aimee Turner,712554,0,0,1
+a04Qk000005FthF,1919532208,2024-10-25,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Gerald Hensley,662275,0,1,0
+a04Qk000005G2Cf,5801549896,2024-10-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michael Bradshaw,182582,0,0,1
+a04Qk000005GKmH,4420143823,2024-10-25,Field,Detail Only,Virtual Call with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Bryan Gomez,399105,0,0,0
+a04Qk000005GM4v,4224755933,2024-10-25,Field,Detail Only,Virtual Call with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Cynthia Morris,976638,0,0,0
+a04Qk000005HeML,9479016183,2024-10-25,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Madison Weber,723398,0,0,1
+a04Qk000005EWtB,2267178301,2024-10-26,Field,Detail Only,Virtual Call,XR-ODT|Zemlora,William Baker,748564,1,0,1
+a04Qk000005I1kL,1333959620,2024-10-26,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Patty Perez,629903,1,1,0
+a04Qk000005IPec,8304615249,2024-10-26,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Kiara Mcintyre,589710,0,0,1
+a04Qk000005Jcec,1320351434,2024-10-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kenneth Lewis,865990,0,0,1
+a04Qk000005Jl6n,6558314098,2024-10-27,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Matthew Moore,842225,1,0,1
+a04Qk000005LfbZ,3817045042,2024-10-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Lori Hernandez,141672,0,1,0
+a04Qk000005KnT7,9367009302,2024-10-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Whitney Peters,705397,0,0,1
+a04Qk000005LYS1,7671694089,2024-10-28,Field,Detail Only,Virtual Call,XR-ODT|Zemlora,Tracy Burke,830429,0,0,0
+a04Qk000005NK6P,0334787745,2024-11-01,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michelle Harmon,944151,0,0,1
+a04Qk000005Ny2D,9479016183,2024-11-01,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Philip Cannon,325772,0,0,0
+a04Qk000005PF4D,5473918992,2024-11-01,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Bryan Gomez,399105,1,0,0
+a04Qk000005Nvh3,6426425560,2024-11-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Ashley Hicks,808011,0,0,1
+a04Qk000005PFFV,7782712222,2024-11-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Patricia Le,272634,0,0,1
+a04Qk000005PIjd,3394312375,2024-11-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,John Bishop,376183,0,0,0
+a04Qk000005QGMP,9367009302,2024-11-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Mary Escobar,237235,0,0,1
+a04Qk000005QkM5,9281467506,2024-11-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Alexander Collins,663054,1,1,1
+a04Qk000005QkVl,8231099428,2024-11-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Alyssa Long,725380,1,0,1
+a04Qk000005QFtN,6207141547,2024-11-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Abigail Shaffer,334053,0,0,1
+a04Qk000005Toxp,0334787745,2024-11-08,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Chad Scott,599948,0,0,0
+a04Qk000005U9ML,7148225149,2024-11-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Shannon Rivera,653306,0,1,1
+a04Qk000005UA77,6558314098,2024-11-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Stephanie Manning,711878,0,0,1
+a04Qk000005UW1B,0966923101,2024-11-08,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jamie Smith,214975,0,0,1
+a04Qk000005VlB4,3542325523,2024-11-09,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,James Brown,759176,0,0,1
+a04Qk000005Tptt,5903152652,2024-11-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Briana Murray,665427,1,0,0
+a04Qk000005Wwdt,1665030303,2024-11-10,Field,Detail Only,Virtual Call,Neurexa|RxProgram,Connie Brown,939482,0,0,1
+a04Qk000005X7vt,8304615249,2024-11-10,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Joshua Reed,167136,0,0,1
+a04Qk000005WyUP,5473918992,2024-11-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram,Nathan Malone,170674,0,1,1
+a04Qk000005XrIn,1959406163,2024-11-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Monica Herrera,809570,0,1,1
+a04Qk000005XyXC,7939275322,2024-11-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa,Melissa Martinez,916449,0,0,0
+a04Qk000005YMfx,8973249585,2024-11-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Donna Landry,736059,0,1,1
+a04Qk000005YRVy,3275005368,2024-11-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Marc Moore,356702,1,0,1
+a04Qk000005YYsP,8591577526,2024-11-11,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Angelica Keith,854639,0,0,1
+a04Qk000005ZRqU,6796305907,2024-11-12,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Ashley Hall,863587,0,0,0
+a04Qk000005b6ht,6426425560,2024-11-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Carolyn Miller,608993,0,0,0
+a04Qk000005bRzF,4933255102,2024-11-15,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Dana Martinez,947272,0,0,1
+a04Qk000005baEX,0966923101,2024-11-15,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Scott Williams,265080,1,0,1
+a04Qk000005bebW,4120724099,2024-11-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kathleen Moran,781446,0,0,1
+a04Qk000005bgJy,2194724179,2024-11-15,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Charles Schultz,328275,0,0,1
+a04Qk000005blWX,1919532208,2024-11-15,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Diana May,440035,1,1,1
+a04Qk000005cxIj,1996971356,2024-11-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Mark Brown,612340,1,0,1
+a04Qk000005dIbh,7782712222,2024-11-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Theresa Williams,989921,0,0,0
+a04Qk000005caUF,6558314098,2024-11-16,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Elizabeth Fowler,944962,1,0,1
+a04Qk000005cu37,7270460697,2024-11-16,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Julie Alexander,100599,0,0,0
+a04Qk000005d45h,0902824860,2024-11-16,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Kathy Rivas,549245,0,0,0
+a04Qk000005eR9u,2728316409,2024-11-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Ashley Waller,905635,1,0,1
+a04Qk000005gmer,1320351434,2024-11-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,John Daniel,865179,1,0,0
+a04Qk000005feOx,1460932506,2024-11-18,Field,Detail Only,Virtual Call,Trivaxa|Zemlora,Jeffrey Chavez,948749,1,0,1
+a04Qk000005fvib,4065948754,2024-11-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Phillip Nelson,974244,0,0,0
+a04Qk000005g87x,8986072285,2024-11-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Heather Fields,198907,0,0,0
+a04Qk000005gC57,8304615249,2024-11-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,George Harper,350280,0,0,0
+a04Qk000005gCEn,1858749035,2024-11-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,John Bishop,376183,0,1,1
+a04Qk000005gFJ7,1560760274,2024-11-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Christina Walters,319684,0,0,1
+a04Qk000005hDaD,6558314098,2024-11-19,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Lisa Barnes,403445,0,0,1
+a04Qk000005iXa6,7782712222,2024-11-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Robert Montgomery,992697,0,0,0
+a04Qk000005ix38,8973249585,2024-11-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Patricia Rodriguez,881177,0,0,1
+a04Qk000005j2PO,1471204659,2024-11-22,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Victoria Garcia,581741,1,0,0
+a04Qk000005lEMQ,0209607429,2024-11-22,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Andrew Avila,598369,1,0,1
+a04Qk000005kULC,3542325523,2024-11-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Chad Jones,751332,0,1,1
+a04Qk000005kcqc,7764791578,2024-11-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Joel Williams,503457,1,1,1
+a04Qk000005l23V,3635408476,2024-11-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jeremy Turner,749468,0,0,1
+a04Qk000005nPs1,1320351434,2024-11-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Zachary Ferrell,498591,0,0,1
+a04Qk000005m1Gf,6426425560,2024-11-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Frank Cordova,322086,1,0,0
+a04Qk000005mInl,5839719484,2024-11-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Patrick Thornton,680828,0,0,1
+a04Qk000005mbDh,2015333340,2024-11-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Anthony Rodriguez,671412,1,0,0
+a04Qk000005mg25,0966923101,2024-11-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Whitney Peters,705397,1,1,1
+a04Qk000005mjKv,4862161942,2024-11-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kiara Mcintyre,589710,0,0,1
+a04Qk000005p4hp,5903152652,2024-11-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michele Williams,191161,1,0,0
+a04Qk000005kvlB,5699424927,2024-11-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Kathleen Moran,781446,0,0,0
+a04Qk000005nL8T,0334787745,2024-11-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Denise Mccann,665579,1,0,1
+a04Qk000005nZzR,3394312375,2024-11-25,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Paula Bradley,871476,1,0,1
+a04Qk000005nc9L,2112870144,2024-11-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa,Frank Cordova,322086,0,0,1
+a04Qk000005ngo1,3817045042,2024-11-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Ashley Hicks,808011,0,1,1
+a04Qk000005qIUD,1996971356,2024-11-25,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Aimee Turner,712554,0,0,1
+a04Qk000005ow9B,4780076994,2024-11-26,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Yvonne Burns,335612,0,0,0
+a04Qk000005p48N,5801549896,2024-11-26,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,John Daniel,865179,0,0,0
+a04Qk000005nnxZ,3152496265,2024-11-29,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Matthew Moon,676510,1,0,0
+a04Qk000005qEgj,4065948754,2024-11-29,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Emily Bennett,579434,1,1,1
+a04Qk0000058kR5,7634697329,2024-11-30,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Matthew Foster,688508,0,0,1
+a04Qk000005rQUX,5473918992,2024-11-30,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Olivia Harris,823378,0,0,0
+a04Qk000005rXuD,7782712222,2024-11-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Tracy Burke,830429,1,0,1
+a04Qk000005rpSv,4309983158,2024-11-30,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Christopher Guerra,663750,1,0,1
+a04Qk000005rqDh,1471204659,2024-11-30,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jesse Perry,102260,0,0,0
+a04Qk000005s4TZ,6558314098,2024-11-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jennifer Collins,723939,0,0,1
+a04Qk000005tOGX,9281467506,2024-11-30,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,John Anderson,542666,1,1,0
+a04Qk000005tOwT,8231099428,2024-11-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Amanda Jones,132938,0,0,0
+a04Qk000005tQev,3591849833,2024-11-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Mrs. Kristen Reyes,559381,0,1,1
+a04Qk000005uQrN,4933255102,2024-11-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kiara Mcintyre,589710,0,0,1
+a04Qk000005uXTF,6558314098,2024-12-01,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Lisa Archer,974628,0,0,1
+a04Qk000005uY7N,7816661846,2024-12-01,Virtual,Detail Only,Phone Call with Office Staff,Trivaxa|Zemlora,Victor Baker,913694,1,0,0
+a04Qk000005ufIX,8591577526,2024-12-01,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Dr. William Warren,492077,0,0,1
+a04Qk000005w1k1,1294518018,2024-12-05,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,1,0,0
+a04Qk000005wV5O,5473918992,2024-12-05,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Matthew Moore,842225,1,0,1
+a04Qk000005x3tR,8313970090,2024-12-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Maria Jones,378517,0,0,1
+a04Qk000005xr8f,6558314098,2024-12-07,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Shane Henderson,452944,0,0,0
+a04Qk000005yAeL,9367009302,2024-12-07,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Jeremy Mitchell,378082,0,0,0
+a04Qk000005yfIL,1919532208,2024-12-07,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Keith Jennings,946721,0,0,1
+a04Qk000005yFR7,1471204659,2024-12-08,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Brian Ramirez,542417,0,0,1
+a04Qk000005yJBN,4309983158,2024-12-08,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Mary Escobar,237235,1,0,0
+a04Qk000005yJPt,5839719484,2024-12-08,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Victor Taylor,806073,0,0,0
+a04Qk000005yLMr,1460932506,2024-12-08,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Carolyn Miller,608993,0,0,0
+a04Qk000005yRgn,1294518018,2024-12-08,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Abigail Shaffer,334053,0,0,0
+a04Qk000005yUht,4748013667,2024-12-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Karla Ramos,884309,1,0,1
+a04Qk000005yUjV,6255338390,2024-12-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Tina Sanders,887352,0,0,1
+a04Qk000005yepJ,2015333340,2024-12-08,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Jessica Garcia,174299,0,0,1
+a04Qk000005ytbR,7919253536,2024-12-09,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Paul Jones,205907,0,0,1
+a04Qk000005yxf3,9224283245,2024-12-09,Field,Detail Only,Virtual Call with HCP,Trivaxa|Zemlora,Tina Sanders,887352,0,1,1
+a04Qk000005z87R,7764791578,2024-12-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Erin Warner,632323,0,0,1
+a04Qk000005zwAf,7782712222,2024-12-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Shelly Alexander,107540,1,0,0
+a04Qk0000060h4j,4882034568,2024-12-14,Virtual,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Stephanie Manning,711878,0,0,1
+a04Qk0000061ULZ,1295993858,2024-12-16,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Colton Martinez,361941,0,0,1
+a04Qk00000625mX,3635408476,2024-12-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Ryan Munoz,207473,0,0,1
+a04Qk00000627bR,1560760274,2024-12-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Gary Jackson,171262,0,0,0
+a04Qk00000629YP,3591849833,2024-12-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Courtney Gonzalez,581141,0,0,1
+a04Qk0000062Bn7,4933255102,2024-12-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Allison Hill,770487,0,0,0
+a04Qk0000062PWj,8304615249,2024-12-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Matthew Foster,688508,0,0,1
+a04Qk000002dCpl,3591849833,2024-12-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Michael Evans,344098,0,0,0
+a04Qk0000062cSL,1460932506,2024-12-20,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Paula Moreno,832052,1,0,1
+a04Qk0000062cqX,5903152652,2024-12-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Sandra Aguilar,738720,0,0,0
+a04Qk0000062dbJ,9036775682,2024-12-20,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,David Smith,238739,0,0,1
+a04Qk0000062jIX,6558314098,2024-12-20,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Mrs. Diane Reyes,356150,1,0,1
+a04Qk0000062l2b,5873557678,2024-12-20,Field,Detail Only,HCP Meal,Trivaxa|Zemlora,Cristian Santos,388389,1,0,1
+a04Qk0000062r1Z,5473918992,2024-12-20,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Judy Baker,308496,0,0,0
+a04Qk0000063giP,0334787745,2024-12-21,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Lori Guerrero,189814,0,0,1
+a04Qk0000063nLh,8973249585,2024-12-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Colton Martinez,361941,0,0,0
+a04Qk0000063uqD,5431247263,2024-12-21,Field,Detail Only,Office Visit (no prescriber contact),Norexel|Trivaxa,Jenna Larson,414569,0,0,0
+a04Qk0000064WU6,6558314098,2024-12-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Rebecca Valencia,279451,1,0,1
+a04Qk0000064Za1,9367009302,2024-12-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Diana May,440035,1,0,1
+a04Qk0000064baD,3720724605,2024-12-22,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Richard Smith,203198,0,0,1
+a04Qk0000062A9V,5699424927,2024-12-23,Field,Detail Only,Virtual Call,XR-ODT|Zemlora,Joseph Knight,801474,0,0,0
+a04Qk0000064zO1,4666164186,2024-12-23,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Megan Young,338968,0,0,1
+a04Qk0000064zz8,5801549896,2024-12-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Natalie Bautista,662336,0,1,1
+a04Qk000006533R,1996971356,2024-12-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sergio Knight,411120,0,0,0
+a04Qk00000657VF,9485084676,2024-12-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Karla Ramos,884309,0,0,1
+a04Qk0000065xYf,6796305907,2024-12-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Dana Martinez,947272,0,0,0
+a04Qk00000667Ef,0966923101,2024-12-26,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Tanya Kim,310922,1,0,0
+a04Qk0000066BF3,4548831684,2024-12-26,Virtual,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Joshua Cooke,654816,1,0,1
+a04Qk0000066Bmv,4548831684,2024-12-26,Virtual,Detail Only,Fax to HCP Office,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,1,0,1
+a04Qk0000066C4f,7919253536,2024-12-26,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Judy Baker,308496,0,0,1
+a04Qk0000066DFF,7764791578,2024-12-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brett Burns,246991,1,1,0
+a04Qk0000066FCD,7782712222,2024-12-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Anthony Rodriguez,671412,0,0,0
+a04Qk0000066KAH,1919532208,2024-12-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Michael Warner,694916,1,0,1
+a04Qk0000066Kwf,4699280137,2024-12-26,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Charles Lester,202664,0,0,1
+a04Qk0000066deL,4309983158,2024-12-26,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Edward Burgess,544154,1,0,1
+a04Qk0000066drF,5839719484,2024-12-26,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Stephanie Salazar,712982,1,0,0
+a04Qk0000066EKz,9367009302,2024-12-27,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Mrs. Diane Reyes,356150,0,0,1
+a04Qk0000066eTx,1320351434,2024-12-27,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Jeffrey Mills,850981,0,1,1
+a04Qk0000067tsM,8942697513,2024-12-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Rhonda Martin,323508,0,0,1
+a04Qk000006836v,9224283245,2024-12-27,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Daniel Kane,677057,1,0,0
+a04Qk0000062MiX,7634697329,2024-12-28,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Marie Christian,161733,1,1,1
+a04Qk00000657v3,1460932506,2024-12-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jessica Garcia,174299,0,0,0
+a04Qk0000068AI5,4666164186,2024-12-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kiara Mcintyre,589710,0,0,0
+a04Qk0000068K4X,1996971356,2024-12-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Ronald Davis,922157,0,0,1
+a04Qk0000068KkT,9485084676,2024-12-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Abigail Shaffer,334053,0,0,1
+a04Qk0000068LIL,2015333340,2024-12-28,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Angie Henderson,126225,1,0,1
+a04Qk000005qCgX,4065948754,2024-12-29,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Jake Campbell,429445,1,0,1
+a04Qk0000068ng2,6690178170,2024-12-29,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Debra Morton,575763,0,0,1
+a04Qk0000068sQu,6558314098,2024-12-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Isaiah Avila,865388,1,0,1
+a04Qk00000698MH,8986072285,2024-12-29,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Holly Farmer,682765,0,1,1
+a04Qk00000698R7,6690178170,2024-12-29,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Amy Silva,172933,1,0,1
+a04Qk0000069up7,1647686625,2024-12-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Laura Roberts,172574,1,0,0
+a04Qk0000069uQw,7044574003,2024-12-30,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Angela Lin,789305,0,0,0
+a04Qk000006CDUH,3542325523,2025-01-03,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Lindsay Martinez,772097,0,0,1
+a04Qk000006DW0D,1647686625,2025-01-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Maria Henderson,176066,0,0,0
+a04Qk000006DVP7,1996971356,2025-01-04,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Cheyenne Horton,246413,0,0,0
+a04Qk000006Dai9,4120724099,2025-01-04,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,David Wright,518801,0,0,1
+a04Qk000006FABh,7922091548,2025-01-05,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Mark Perez,988662,0,0,0
+a04Qk000006FAGX,7922091548,2025-01-05,Field,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Jennifer Adkins,757924,0,0,1
+a04Qk000006FCwf,7459668295,2025-01-05,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Kristen Davis,518373,1,1,1
+a04Qk000006FEjz,7459668295,2025-01-05,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Jeremy Mitchell,378082,0,0,0
+a04Qk000006GEZp,1320351434,2025-01-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sara Fuller,790993,0,0,1
+a04Qk000006GASz,4065948754,2025-01-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Amber Obrien,526833,0,0,0
+a04Qk000006GCY1,5435278493,2025-01-06,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Theresa Clark,422451,0,0,1
+a04Qk000006GDvV,4666164186,2025-01-06,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Crystal Johnson,330283,0,0,1
+a04Qk000006GEy3,1540489160,2025-01-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Everett,728038,0,1,1
+a04Qk000006HnLp,6558314098,2025-01-09,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,George Harper,350280,0,0,0
+a04Qk000006Htsf,7044574003,2025-01-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Victor Taylor,806073,0,0,1
+a04Qk000006I7KX,4748013667,2025-01-09,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Aimee Montoya,482554,0,0,0
+a04Qk000006I8rh,6255338390,2025-01-09,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Kathy Rivas,549245,0,0,0
+a04Qk000006IDUn,5473918992,2025-01-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kathleen Moran,781446,0,0,0
+a04Qk000006J4m1,9479016183,2025-01-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Robert Oconnell,814825,0,0,0
+a04Qk000006J8Pp,7020431305,2025-01-10,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Joshua Cooke,654816,0,0,1
+a04Qk000006KL85,7919253536,2025-01-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Andrew Avila,598369,1,0,1
+a04Qk000006HqbR,0898030635,2025-01-11,Field,Detail Only,Virtual Call,Neurexa|Norexel|RxProgram,Allison Hill,770487,1,0,0
+a04Qk000006Hqht,7238247225,2025-01-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,James Ferrell,331148,0,0,0
+a04Qk000006Kb81,6796305907,2025-01-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,William Baker,748564,0,0,1
+a04Qk000006MIvi,3542325523,2025-01-11,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Jonathan Lawrence,330914,0,1,1
+a04Qk000006I4Xx,7148225149,2025-01-12,Field,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Rhonda Martin,323508,0,0,1
+a04Qk000006M50n,2015333340,2025-01-12,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Jason Powell,169403,0,0,1
+a04Qk000006MLta,5473918992,2025-01-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Denise Mccann,665579,1,0,1
+a04Qk000006M6bB,7148225149,2025-01-13,Field,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Melissa Gates,149405,0,0,0
+a04Qk000006N8Cj,8986072285,2025-01-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Joshua Reed,167136,0,0,1
+a04Qk000006NAT4,8973249585,2025-01-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Colton Martinez,361941,0,0,1
+a04Qk000006NJ9l,4065948754,2025-01-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,John Whitehead,802729,0,1,1
+a04Qk000006NSHt,0902824860,2025-01-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sergio Knight,411120,0,1,1
+a04Qk000006SZ7R,2267178301,2025-01-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Alyssa Long,725380,0,0,0
+a04Qk000006OdO9,1294518018,2025-01-16,Virtual,Detail Only,Phone Call with Clinical Staff,Neurexa|RxProgram|Trivaxa|Zemlora,Ashley Hall,863587,1,0,1
+a04Qk000006On0i,2069737897,2025-01-16,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Sherri Baker,106814,1,0,1
+a04Qk000006PNQz,6558314098,2025-01-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,David Thompson,783823,0,1,0
+a04Qk000006QZrV,4548831684,2025-01-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Matthew Mcmillan,270555,1,0,1
+a04Qk000006Qotl,4065948754,2025-01-17,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Rodney Morales,439902,0,0,1
+a04Qk000006Rpqz,5839719484,2025-01-18,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Dr. Hannah Patterson,456699,0,1,1
+a04Qk000006S5UL,6690178170,2025-01-18,Field,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Zemlora,Helen Jones,430776,1,0,1
+a04Qk000006SiQs,8942697513,2025-01-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Angie Henderson,126225,0,0,1
+a04Qk000006UCZp,1320351434,2025-01-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Kiara Mcintyre,589710,0,0,1
+a04Qk000006UPAQ,9281467506,2025-01-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Cynthia Rowe,716886,0,0,1
+a04Qk000006N8sf,8986072285,2025-01-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Emily Bennett,579434,0,0,0
+a04Qk000006VPpt,6690178170,2025-01-20,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Ashley Waller,905635,0,0,1
+a04Qk000006VdCw,7459668295,2025-01-20,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Michelle Harmon,944151,1,0,1
+a04Qk000006VnPB,7036441179,2025-01-20,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Courtney Mills,480612,0,0,1
+a04Qk000006XmIX,5699424927,2025-01-23,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Paula Bradley,871476,1,0,0
+a04Qk000006Y1Ha,0477687523,2025-01-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Mark Perez,988662,0,0,1
+a04Qk000006Y23x,7148225149,2025-01-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Matthew Foster,688508,1,0,1
+a04Qk000006Y6Fd,7459668295,2025-01-23,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Matthew Moore,842225,1,0,1
+a04Qk000006YBbu,7919253536,2025-01-23,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Abigail Shaffer,334053,1,0,1
+a04Qk000006YS1d,8986072285,2025-01-23,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Brandon Bailey MD,377932,0,0,0
+a04Qk000006ZHfG,9485084676,2025-01-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Julian Conner,692683,0,1,1
+a04Qk000006ZSu2,6558314098,2025-01-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Derek Zuniga,131244,0,0,1
+a04Qk000006a1be,0902824860,2025-01-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Paul Castaneda,260265,0,0,1
+a04Qk000006a8LO,0488707492,2025-01-24,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Sharon Cherry,271339,1,0,1
+a04Qk000006bHw5,7238247225,2025-01-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Ryan Munoz,207473,0,0,1
+a04Qk000006dalD,4933255102,2025-01-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brian Lee,899550,0,0,1
+a04Qk000006benq,4862161942,2025-01-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Rebecca Valencia,279451,0,1,1
+a04Qk000006ber4,3542325523,2025-01-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Nicole Herring,680099,1,0,0
+a04Qk000006bw4n,6255338390,2025-01-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Jamie Arnold,876646,0,0,0
+a04Qk000006bwCr,4748013667,2025-01-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Patricia Rodriguez,881177,1,1,0
+a04Qk000006daxP,4933255102,2025-01-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michael Bradshaw,182582,0,0,1
+a04Qk000006dUqn,5839719484,2025-01-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Aaron Wise,835911,0,0,0
+a04Qk000006dVen,4065948754,2025-01-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Stephen Hoffman,455784,0,0,0
+a04Qk000006dxft,2015333340,2025-01-26,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,0,0,1
+a04Qk000006eY4M,4309983158,2025-01-26,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Mike Allen,996865,0,0,1
+a04Qk000006ewuf,2874097012,2025-01-27,Field,Detail with Sample,Face-to-Face with HCP,Norexel,Alyssa Long,725380,1,1,1
+a04Qk000006f6E5,8973249585,2025-01-27,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Christopher Parker,955662,0,1,1
+a04Qk000006fCL7,9281467506,2025-01-27,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Madison Weber,723398,0,1,1
+a04Qk000006guaF,5873557678,2025-01-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Daniel Wagner,877572,0,0,1
+a04Qk000006hH8d,8986072285,2025-01-30,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Shannon James,340062,0,0,1
+a04Qk000006hLLv,0477687523,2025-01-30,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Trevor Johnson,542374,0,1,0
+a04Qk000006hPvl,7459668295,2025-01-30,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Gerald Hensley,662275,1,0,0
+a04Qk000006ha6P,6690178170,2025-01-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Paula Bradley,871476,0,0,0
+a04Qk000006i6ZK,4933255102,2025-01-30,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Timothy Duncan,377370,0,0,1
+a04Qk000006ewpp,9479016183,2025-02-01,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,April Frost,133659,1,0,1
+a04Qk000006ipsz,3394312375,2025-02-01,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Elaine Brooks,392004,0,0,0
+a04Qk000006jMiT,7270460697,2025-02-01,Virtual,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Zemlora,Jeremy Turner,749468,0,0,0
+a04Qk000006kQk1,7044574003,2025-02-02,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Frank Cordova,322086,1,0,0
+a04Qk000006kqJV,6558314098,2025-02-02,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Johnathan Davis,300896,0,0,0
+a04Qk000006kutO,8313970090,2025-02-02,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Mark Brown,612340,0,1,1
+a04Qk000006n958,7919253536,2025-02-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Wayne Morgan,761759,0,1,0
+a04Qk000006pKdx,0477687523,2025-02-04,Field,Detail Only,Phone Call with Office Staff,Neurexa|RxProgram|Zemlora,Jeffrey Johnson,930555,0,1,1
+a04Qk000006pTir,5473918992,2025-02-07,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Zemlora,Kathleen Moran,781446,1,0,1
+a04Qk000006rryn,1647686625,2025-02-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Devon Flores,245051,0,0,1
+a04Qk000006nVaH,0898030635,2025-02-08,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Paul Wilson,428838,0,0,1
+a04Qk000006nVbt,9479016183,2025-02-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Kathleen Webster,358175,0,0,1
+a04Qk000006p9Dt,3152496265,2025-02-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Denise Davenport,491559,0,0,1
+a04Qk000006qo8X,8942697513,2025-02-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Cameron Parker,765822,0,0,1
+a04Qk000006sTb3,4933255102,2025-02-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Mark Brown,612340,0,0,1
+a04Qk000006s8mj,7044574003,2025-02-09,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Jeremy Mitchell,378082,1,1,0
+a04Qk000006nVC5,5873557678,2025-02-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Patrick Thornton,680828,0,0,0
+a04Qk000006upkM,4065948754,2025-02-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeremy Turner,749468,1,1,1
+a04Qk000006xEJd,6558314098,2025-02-14,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Jamie Smith,214975,0,0,0
+a04Qk000006xYLa,1996971356,2025-02-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Robert Potter,774079,0,1,0
+a04Qk000006yLvl,7238247225,2025-02-15,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Paul Lewis,161324,0,1,1
+a04Qk0000070KSZ,9479016183,2025-02-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Lauren Carson,522179,0,0,1
+a04Qk0000070KxB,0898030635,2025-02-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Christopher Bass,766563,0,0,1
+a04Qk0000071tCv,0477687523,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,David Thompson,783823,0,0,0
+a04Qk0000071wZ0,7459668295,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Katherine Salas,656116,1,0,1
+a04Qk0000071xGX,4065948754,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Tracy House,407419,0,0,0
+a04Qk00000721FJ,5839719484,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Sherry Decker,456778,0,1,1
+a04Qk0000072Fq9,5903152652,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Daniel Wagner,877572,1,1,0
+a04Qk0000072LCQ,5473918992,2025-02-17,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sherri Baker,106814,0,0,0
+a04Qk0000072Tl3,3542325523,2025-02-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Aimee Montoya,482554,0,0,1
+a04Qk000006hSqQ,6690178170,2025-02-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Timothy Romero,226882,0,0,0
+a04Qk0000073IKX,8973249585,2025-02-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,James Brown,759176,0,0,1
+a04Qk0000073N7K,8986072285,2025-02-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Lauren Carson,522179,0,0,1
+a04Qk0000073f4D,4933255102,2025-02-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Debra Morton,575763,0,0,1
+a04Qk0000073iF0,6981113444,2025-02-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Jeffrey Chavez,948749,0,0,1
+a04Qk0000075DJz,6558314098,2025-02-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Kathleen Webster,358175,0,0,0
+a04Qk0000075kZF,5473918992,2025-02-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Evelyn Galvan,497887,1,0,1
+a04Qk0000079QIb,1996971356,2025-02-21,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Robert Oconnell,814825,1,1,1
+a04Qk0000077OZR,2874097012,2025-02-22,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Paul Jones,205907,1,0,1
+a04Qk0000077Taj,5801549896,2025-02-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Tracy Ballard,777568,1,0,1
+a04Qk0000077VRF,5435278493,2025-02-22,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Joann Ferguson,238890,1,0,0
+a04Qk0000078c45,3591849833,2025-02-23,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Allison Smith,666847,1,0,0
+a04Qk0000078qND,1320351434,2025-02-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,David Douglas Jr.,358607,0,0,1
+a04Qk0000073VKz,8986072285,2025-02-24,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Ashley Hall,863587,0,0,1
+a04Qk000007A3dJ,5699424927,2025-02-24,Field,Detail Only,Virtual Call with HCP,XR-ODT|Zemlora,John Pierce,900581,0,0,1
+a04Qk000007AAjd,7044574003,2025-02-24,Field,Detail Only,HCP Meal,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Helen Jones,430776,1,1,1
+a04Qk000007Asvx,7782712222,2025-02-24,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Kathleen Moran,781446,0,0,0
+a04Qk000007CGL7,6558314098,2025-02-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Daniel Murphy,500156,0,0,1
+a04Qk000007CXAf,2069737897,2025-02-25,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Robin Young,523389,0,1,0
+a04Qk0000074Ktl,2180873302,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Margaret Coleman,704201,0,0,1
+a04Qk000007FfMz,7238247225,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Andrew Reynolds,903035,0,0,1
+a04Qk000007FfQD,0898030635,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Erin Warner,632323,0,0,0
+a04Qk000007Ffmn,8942697513,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Mrs. Diane Reyes,356150,1,0,0
+a04Qk000007FmgD,7044574003,2025-02-28,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Kenneth Scott,961722,1,0,1
+a04Qk000007FpB4,4065948754,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Charles Schultz,328275,1,1,1
+a04Qk000007Fzjt,3542325523,2025-02-28,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Crystal Robinson,476417,1,0,1
+a04Qk000007GpDp,9367009302,2025-02-28,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Johnathan Davis,300896,0,0,0
+a04Qk000007HewH,1460932506,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Elaine Brooks,392004,0,0,1
+a04Qk000007Hyer,6558314098,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,James Parks,526156,1,0,0
+a04Qk000007K1S9,5839719484,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Benjamin Smith,160738,0,1,0
+a04Qk000007KwQP,8313970090,2025-02-28,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Trevor Johnson,542374,0,0,0
+a04Qk000007L9PF,1320351434,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jason Stein,892495,1,1,0
+a04Qk000007Mj47,8313970090,2025-02-28,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Laura Roberts,172574,1,0,0
+a04Qk000007LHZh,1460932506,2025-03-04,Field,Detail Only,HCP Meal,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Jordan Chambers,163556,0,0,1
+a04Qk000007MKth,6690178170,2025-03-04,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Cheyenne Horton,246413,0,1,1
+a04Qk000007Mh5X,7459668295,2025-03-04,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,William Barrett,595948,0,1,0
+a04Qk000007MkTB,0477687523,2025-03-04,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Spencer Haynes,287330,0,1,0
+a04Qk000007OZ2D,5473918992,2025-03-04,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Monica Herrera,809570,0,1,0
+a04Qk000007PIs9,0898030635,2025-03-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Carrie Wright,802258,1,0,0
+a04Qk000007PL6r,6690178170,2025-03-06,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Denise Jones,329974,0,0,1
+a04Qk000007Qg9G,4666164186,2025-03-07,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Richard Rodriguez,771088,0,0,1
+a04Qk000007QyxN,6558314098,2025-03-07,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Timothy Romero,226882,0,1,1
+a04Qk000007Rl0Q,9479016183,2025-03-08,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,April Frost,133659,0,0,1
+a04Qk000007Ry7J,4065948754,2025-03-08,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Ashley Hall,863587,0,1,1
+a04Qk000007U5Xh,7459668295,2025-03-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Zemlora,Dr. Hannah Patterson,456699,0,0,1
+a04Qk000007U5av,0477687523,2025-03-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Zemlora,Nichole Alvarez,197793,0,1,0
+a04Qk000007U7RR,8986072285,2025-03-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brett Burns,246991,1,1,1
+a04Qk000007UAQv,7782712222,2025-03-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Scott Thomas,153045,0,0,0
+a04Qk000007VP4X,9479016183,2025-03-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Mrs. Kristen Reyes,559381,1,0,1
+a04Qk000007VgDS,6690178170,2025-03-12,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Ashley Hicks,808011,0,0,1
+a04Qk000007WWoj,6796305907,2025-03-13,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Kevin Walters,273148,0,0,0
+a04Qk000007WZg9,5873557678,2025-03-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Julie Alexander,100599,0,0,1
+a04Qk000007XBwj,3591849833,2025-03-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Tina Sanders,887352,0,0,1
+a04Qk000007XK2L,1996971356,2025-03-13,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Kenneth Lewis,865990,0,1,0
+a04Qk000007Xvuk,7044574003,2025-03-14,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Rebecca Jackson,623481,1,0,1
+a04Qk000007YCAn,6558314098,2025-03-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Helen Jones,430776,0,1,1
+a04Qk000007YH8r,2069737897,2025-03-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Lindsey Walker,267753,1,0,1
+a04Qk000007aVyv,6255338390,2025-03-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Megan Young,338968,0,0,1
+a04Qk000007aW0X,4748013667,2025-03-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Brenda Hall,634277,0,1,1
+a04Qk000007Zx9F,7238247225,2025-03-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Christopher Bass,766563,0,0,1
+a04Qk000007b48f,3542325523,2025-03-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Tracy Montoya,487477,1,0,1
+a04Qk000007U7T3,8986072285,2025-03-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Shannon Walker,821590,0,0,0
+a04Qk000007c9Kn,6690178170,2025-03-18,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Richard Rodriguez,771088,0,0,1
+a04Qk000007dEn4,5873557678,2025-03-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Felicia Aguilar,804318,0,0,0
+a04Qk000007dvwr,6558314098,2025-03-19,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Mike Allen,996865,1,0,1
+a04Qk000007eB0k,5473918992,2025-03-19,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Kirk Carter,352572,0,0,1
+a04Qk000007eDXB,7238247225,2025-03-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Debra Christian,857168,0,0,1
+a04Qk000007exbd,7044574003,2025-03-20,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Rebecca Valencia,279451,0,0,1
+a04Qk000007fDZx,3542325523,2025-03-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Robin Young,523389,1,0,1
+a04Qk000007fEar,3591849833,2025-03-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jordan Chambers,163556,1,0,1
+a04Qk000007fIcr,7036441179,2025-03-20,Field,Detail with Sample,HCP Meal,Norexel,Victoria Garcia,581741,1,0,0
+a04Qk000007geg9,7919253536,2025-03-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,James Parks,526156,0,0,1
+a04Qk000007G1aQ,4065948754,2025-03-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Ryan Munoz,207473,0,0,0
+a04Qk000007gZN7,1996971356,2025-03-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Michael Farrell,161483,0,1,1
+a04Qk000007gaRF,6796305907,2025-03-21,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Mrs. Kristen Reyes,559381,0,0,1
+a04Qk000007gaav,6796305907,2025-03-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Jeremy Dalton,972064,1,0,1
+a04Qk000007ge6f,9479016183,2025-03-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Katherine Salas,656116,0,0,1
+a04Qk000007ge8H,0898030635,2025-03-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Chad Jones,751332,0,0,1
+a04Qk000007hsh3,9367009302,2025-03-22,Field,Detail Only,Virtual Call with HCP,Neurexa|Norexel|RxProgram,David Alvarez,249811,0,0,1
+a04Qk000007l2K5,7782712222,2025-03-25,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Tammie Bright,446479,0,0,0
+a04Qk000007l6vZ,3542325523,2025-03-26,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Amanda Jones,132938,1,0,0
+a04Qk000007lmJh,2874097012,2025-03-26,Field,Detail Only,Face-to-Face with HCP,Norexel,Brenda Wright,398830,1,1,0
+a04Qk000007mzI5,4666164186,2025-03-26,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Nathan Freeman,211579,1,0,0
+a04Qk000007off3,2069737897,2025-03-26,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Victor Taylor,806073,0,0,1
+a04Qk000007oAsz,3591849833,2025-03-27,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Shelia Wallace,639131,0,1,0
+a04Qk000007u3C5,0898030635,2025-04-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Kevin Walters,273148,0,0,1
+a04Qk000007u3Ll,9479016183,2025-04-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Hannah Luna,346629,0,0,1
+a04Qk000007xVzp,7044574003,2025-04-04,Field,Detail Only,HCP Meal,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Gary Jackson,171262,0,0,1
+a04Qk000007xQ06,7238247225,2025-04-05,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Briana Murray,665427,1,0,0
+a04Qk000007xRL7,4065948754,2025-04-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Ellen Morgan,299122,0,0,0
+a04Qk000007xTra,5873557678,2025-04-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Julian Conner,692683,1,0,0
+a04Qk000007xcTR,5699424927,2025-04-05,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Sierra Johnson,584714,0,1,1
+a04Qk000007xpgn,6558314098,2025-04-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Daniel Salinas,898975,0,0,1
+a04Qk000007y0E1,4448328468,2025-04-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Ana Hill,604740,1,0,0
+a04Qk000007y0HF,9028036313,2025-04-05,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,0,0,0
+a04Qk000007yLTm,6690178170,2025-04-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Zachary Hicks,835392,1,0,1
+a04Qk000007xRMj,4065948754,2025-04-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Derek Zuniga,131244,0,0,0
+a04Qk000007zvqC,2874097012,2025-04-09,Field,Detail Only,Face-to-Face with HCP,Norexel,Joel Williams,503457,0,0,0
+a04Qk0000082n86,1996971356,2025-04-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sandra Drake,656926,1,0,1
+a04Qk00000816hu,5873557678,2025-04-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Anthony Rodriguez,671412,1,1,1
+a04Qk0000081C2X,0898030635,2025-04-11,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Daniel Salinas,898975,0,0,1
+a04Qk0000081D9t,9479016183,2025-04-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Jennifer Collins,723939,0,0,0
+a04Qk0000082tbh,7044574003,2025-04-11,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Ana Hill,604740,1,0,0
+a04Qk0000083Oqo,3591849833,2025-04-11,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sandra Drake,656926,1,0,0
+a04Qk0000084Rmb,6558314098,2025-04-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Sandra Drake,656926,0,1,1
+a04Qk0000084n0j,7459668295,2025-04-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Gina Moore,246316,0,0,1
+a04Qk0000084n2L,0477687523,2025-04-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Zemlora,John Anderson,542666,0,0,0
+a04Qk0000084nn8,2194724179,2025-04-12,Field,Detail Only,Office Visit (no prescriber contact),XR-ODT|Zemlora,Stephanie Ross,781453,0,1,0
+a04Qk0000085wBe,4666164186,2025-04-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Christopher Smith,269396,0,1,0
+a04Qk0000086nnp,1647686625,2025-04-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Victor Taylor,806073,0,0,0
+a04Qk0000086nuH,1996971356,2025-04-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Carla Gray,329258,0,1,0
+a04Qk00000886Zu,6558314098,2025-04-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Gregory Ponce,776856,0,1,0
+a04Qk000007MNYD,6690178170,2025-04-17,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Kathleen Moran,781446,0,0,0
+a04Qk000008AlIn,6558314098,2025-04-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Jessica Garcia,174299,1,0,1
+a04Qk000008Bjej,1320351434,2025-04-18,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Victor Taylor,806073,0,0,0
+a04Qk000008Ck8v,2874097012,2025-04-19,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Carolyn Miller,608993,0,0,0
+a04Qk000008Daqg,4065948754,2025-04-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Lisa Jackson,198246,0,0,0
+a04Qk000008DkRp,2020520506,2025-04-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Dana Martinez,947272,0,1,1
+a04Qk000008Dmv6,5699424927,2025-04-20,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,John Pierce,900581,0,0,1
+a04Qk000008Evg9,1858749035,2025-04-23,Field,Detail Only,Office Visit (no prescriber contact),XR-ODT|Zemlora,Daniel Kane,677057,1,1,1
+a04Qk000008EyFp,8973249585,2025-04-23,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sharon Boyd,347861,0,0,0
+a04Qk000008IMVJ,3591849833,2025-05-02,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Kenneth Lewis,865990,0,0,0
+a04Qk000008IP4z,4065948754,2025-05-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Daniel Murphy,500156,0,0,0
+a04Qk000008IU1R,7459668295,2025-05-02,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Zemlora,Brett Burns,246991,0,0,1
+a04Qk000008IU33,0477687523,2025-05-02,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Elizabeth Perkins,982554,0,0,0
+a04Qk000008Iaur,6426425560,2025-05-02,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Carol Tucker,969693,0,1,1
+a04Qk000008JH3l,1919532208,2025-05-03,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Jessica Holmes,498382,1,0,1
+a04Qk000008JkSL,8304615249,2025-05-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Carrie Wright,802258,1,1,0
+a04Qk000008KFuL,5473918992,2025-05-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Judy Baker,308496,1,1,1
+a04Qk000008KG5d,7782712222,2025-05-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Carrie Wright,802258,0,1,1
+a04Qk000008KtF3,6558314098,2025-05-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Jessica Callahan,182627,0,0,1
+a04Qk000008LoV3,0260199592,2025-05-08,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Trivaxa|Zemlora,Connie Brown,939482,0,0,1
+a04Qk000008M1bx,2015333340,2025-05-08,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Patty Perez,629903,1,0,1
+a04Qk000008MUvh,7044574003,2025-05-09,Field,Detail with Sample,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Mary Marshall,322955,1,1,1
+a04Qk000008MVRx,5873557678,2025-05-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Heather Fields,198907,0,0,0
+a04Qk000008Mmiv,1919532208,2025-05-09,Field,Detail Only,HCP Meal,XR-ODT|Zemlora,Melissa Gates,149405,0,1,0
+a04Qk000008MqOL,6690178170,2025-05-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Brittney Phillips,301629,1,0,0
+a04Qk000008MrXJ,8986072285,2025-05-09,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Kerry Chavez DDS,520521,0,0,0
+a04Qk000008NlUf,7919253536,2025-05-09,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Courtney Gonzalez,581141,0,1,1
+a04Qk000008Leib,5699424927,2025-05-10,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram,Gerald Hensley,662275,0,0,1
+a04Qk000008MraX,8986072285,2025-05-10,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sierra Johnson,584714,0,0,1
+a04Qk000008NBnl,2874097012,2025-05-10,Field,Detail Only,Face-to-Face with HCP,Norexel,Matthew Moore,842225,0,0,0
+a04Qk000008OIDh,5873557678,2025-05-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Holly Wood,133326,0,0,0
+a04Qk000008Oqth,3823339649,2025-05-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa,Richard Aguirre,946335,0,1,0
+a04Qk000008PSED,0334787745,2025-05-13,Field,Detail Only,Office Visit (no prescriber contact),XR-ODT|Zemlora,Matthew Moon,676510,1,1,1
+a04Qk000008OB0w,7238247225,2025-05-14,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Lindsey Walker,267753,1,1,1
+a04Qk000008OHZN,0898030635,2025-05-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Briana Murray,665427,1,0,1
+a04Qk000008R5yH,1959406163,2025-05-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,William Barrett,595948,0,0,0
+a04Qk000008RQug,7044574003,2025-05-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Matthew Mcmillan,270555,0,0,1
+a04Qk000008Rpcv,3591849833,2025-05-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Elizabeth Kelley,852787,0,0,1
+a04Qk000008RvSD,8231099428,2025-05-15,Field,Detail Only,Office Visit (no prescriber contact),Trivaxa|Zemlora,Susan Serrano,609597,0,0,0
+a04Qk000008S5Px,4699280137,2025-05-15,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Douglas Gregory,159942,0,0,1
+a04Qk000008UvQr,1996971356,2025-05-15,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Donna Landry,736059,0,0,1
+a04Qk000008TUKf,4448328468,2025-05-16,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Lawrence Adkins,220116,0,0,1
+a04Qk000008ODqm,9479016183,2025-05-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Spencer Haynes,287330,0,0,1
+a04Qk000008OJ3J,0898030635,2025-05-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Stephanie Salazar,712982,1,0,1
+a04Qk000008UNYr,8973249585,2025-05-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Darlene Miller,590785,1,0,0
+a04Qk000008UrK1,6981113444,2025-05-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Charles Shah,360735,0,0,1
+a04Qk000008V3oD,1858749035,2025-05-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,James Brown,759176,0,0,0
+a04Qk000008Xbqb,3591849833,2025-05-21,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Gregory Ponce,776856,0,0,0
+a04Qk000008Y8OL,3823339649,2025-05-21,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa,Laurie Hoffman,577110,0,0,1
+a04Qk000008U72f,0898030635,2025-05-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram,Debra Davidson,391704,0,0,1
+a04Qk000008U7KP,9479016183,2025-05-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Ana Hill,604740,1,0,0
+a04Qk000008WdjB,8986072285,2025-05-22,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Samantha Garcia,407757,0,0,1
+a04Qk000008ZE3V,6690178170,2025-05-22,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Paula Moreno,832052,0,0,1
+a04Qk000008ZFly,7459668295,2025-05-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Elizabeth Perkins,982554,1,0,1
+a04Qk000008ZILd,0477687523,2025-05-22,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Zemlora,Courtney Gonzalez,581141,0,0,0
+a04Qk000008yl97,5699424927,2025-05-22,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Mike Allen,996865,0,0,1
+a04Qk000008ajll,1919532208,2025-05-23,Field,Detail Only,Face-to-Face with HCP,Trivaxa|Zemlora,Lisa Jackson,198246,0,0,0
+a04Qk000008cky5,7044574003,2025-05-23,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Kimberly Gutierrez,891952,0,1,1
+a04Qk000008cERx,5801549896,2025-05-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Matthew Moon,676510,0,0,1
+a04Qk000008cKYz,6558314098,2025-05-24,Field,Detail Only,Office Visit (no prescriber contact),Bravexal|Neurexa|RxProgram|Trivaxa|Zemlora,Timothy Romero,226882,1,0,1
+a04Qk000008cLLN,7764791578,2025-05-24,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Edward Burgess,544154,0,0,0
+a04Qk000008cXuQ,6690178170,2025-05-24,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Hannah Luna,346629,0,0,0
+a04Qk000008bwA6,7238247225,2025-05-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Shannon Jones,460663,0,1,1
+a04Qk000008c2Vd,5873557678,2025-05-27,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Ethan Adams,731262,1,0,0
+a04Qk000008gtmf,2874097012,2025-05-28,Field,Detail Only,Office Visit (no prescriber contact),Norexel,Carla Gray,329258,0,0,1
+a04Qk000008hYcv,9479016183,2025-05-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Abigail Shaffer,334053,0,0,1
+a04Qk000008hZNh,0898030635,2025-05-29,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Daniel Kennedy,787277,0,1,1
+a04Qk000008hdvx,3591849833,2025-05-29,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Cynthia Morris,976638,1,0,1
+a04Qk000008m1gL,4862161942,2025-05-29,Field,Detail Only,Office Visit (no prescriber contact),Bravexal|Neurexa|RxProgram,Garrett Lin,817870,1,0,1
+a04Qk000008kx2A,4065948754,2025-05-31,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Sarah Moore,148050,0,0,0
+a04Qk000008lmz4,7782712222,2025-05-31,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Trivaxa|Zemlora,Joseph Knight,801474,0,0,1
+a04Qk000008mrWr,1858749035,2025-06-03,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Victor Baker,913694,0,0,1
+a04Qk000008n5A2,7238247225,2025-06-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Jessica Garcia,174299,0,0,1
+a04Qk000008om01,1996971356,2025-06-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Christopher Bass,766563,1,0,1
+a04Qk000008sDZx,4713059440,2025-06-03,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Anthony Harmon,115474,1,0,1
+a04Qk000008l85Z,3591849833,2025-06-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Jason Rhodes,630458,0,0,1
+a04Qk000008noOr,3152496265,2025-06-04,Field,Detail Only,HCP Meal,Bravexal|Neurexa|RxProgram|Zemlora,Dana Chapman,171849,0,0,1
+a04Qk000008oR0P,0902824860,2025-06-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Stephanie Salazar,712982,0,0,0
+a04Qk000008ox57,6558314098,2025-06-04,Field,Detail Only,HCP Meal,Bravexal|Neurexa|RxProgram|Trivaxa|Zemlora,Karla Ramos,884309,0,0,1
+a04Qk000008p347,6981113444,2025-06-04,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Richard Aguirre,946335,0,0,1
+a04Qk000008pTPx,2913333011,2025-06-04,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Megan Nelson,163918,0,0,0
+a04Qk000008oeqU,9479016183,2025-06-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Veronica Simpson,717024,0,0,1
+a04Qk000008ogU5,0898030635,2025-06-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Linda Smith,564656,1,1,0
+a04Qk000008rYLV,6426425560,2025-06-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram,Victor Taylor,806073,0,1,0
+a04Qk000008rcXC,6690178170,2025-06-06,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Alyssa Day,166613,0,0,1
+a04Qk000008rdjN,8986072285,2025-06-06,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Sarah Moore,148050,0,0,1
+a04Qk000008sAyg,4862161942,2025-06-06,Field,Detail Only,HCP Meal,Bravexal|Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Shannon Ramsey,785197,1,0,1
+a04Qk000008t57J,9367009302,2025-06-07,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Mary Marshall,322955,0,0,0
+a04Qk000008t58v,9367009302,2025-06-07,Field,Detail Only,Virtual Call,Neurexa|RxProgram|Zemlora,Trevor Johnson,542374,0,0,0
+a04Qk000008w1C1,5473918992,2025-06-10,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Kathleen Webster,358175,0,0,0
+a04Qk000008wyIX,1959406163,2025-06-11,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeffrey Chandler,158655,0,0,0
+a04Qk000008yY0b,5873557678,2025-06-11,Field,Detail Only,HCP Meal,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Ashley Barton,905934,1,0,1
+a04Qk000008srql,7238247225,2025-06-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Garrett Lin,817870,0,0,0
+a04Qk000008sulN,0898030635,2025-06-12,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Joseph Knight,801474,0,0,1
+a04Qk000008ypfl,6558314098,2025-06-12,Field,Detail Only,Office Visit (no prescriber contact),Bravexal|Neurexa|RxProgram|Trivaxa|Zemlora,Amanda Jones,132938,0,0,1
+a04Qk000008zwVW,7406951247,2025-06-12,Field,Detail Only,Face-to-Face with HCP,XR-ODT|Zemlora,Nicole Herring,680099,0,0,0
+a04Qk0000091vK1,7044574003,2025-06-12,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Madison Poole,555884,1,0,0
+a04Qk000008vuth,6690178170,2025-06-13,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Wayne Morgan,761759,0,1,1
+a04Qk0000090FgE,8986072285,2025-06-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Christopher Parker,955662,1,1,1
+a04Qk0000090JAL,6558314098,2025-06-13,Field,Detail Only,HCP Meal,Bravexal|Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Harmon,115474,0,0,0
+a04Qk0000090oZ7,6255338390,2025-06-13,Field,Detail Only,Face-to-Face with HCP,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,John Anderson,542666,1,0,0
+a04Qk0000090oaj,4748013667,2025-06-13,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Donald Wright,496922,1,0,0
+a04Qk000008sm7u,0898030635,2025-06-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Stephanie Manning,711878,1,0,1
+a04Qk000008smuI,9479016183,2025-06-14,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|Norexel|RxProgram,Kathleen Moran,781446,1,0,0
+a04Qk0000093X78,4065948754,2025-06-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Amy Silva,172933,0,0,0
+a04Qk0000093szZ,4862161942,2025-06-17,Field,Detail Only,Office Visit (no prescriber contact),Bravexal|Neurexa|RxProgram,Desiree Tyler,573417,0,0,0
+a04Qk0000093yor,5473918992,2025-06-17,Field,Detail Only,Face-to-Face with HCP,Neurexa|RxProgram|Zemlora,Cynthia Moore,426858,1,0,0
+a04Qk0000094YVn,5801549896,2025-06-17,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Steve Sanchez,910620,0,0,0
+a04Qk0000094iBl,7044574003,2025-06-18,Field,Detail Only,HCP Meal,Neurexa|Norexel|RxProgram|Trivaxa|Zemlora,Katie Suarez,642717,0,1,1
+a04Qk00000955zZ,1919532208,2025-06-18,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Stephanie Williams,349565,0,1,1
+a04Qk0000095e4T,0334787745,2025-06-19,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Tamara Davis,294851,0,0,1
+a04Qk0000096r2s,8973249585,2025-06-19,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Zemlora,Jeremy Mitchell,378082,1,0,0
+a04Qk000008IawT,6426425560,2025-06-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Trivaxa|Zemlora,Anthony Rodriguez,671412,0,1,1
+a04Qk000008rdrR,8986072285,2025-06-20,Field,Detail Only,HCP Meal,Neurexa|RxProgram|Zemlora,Katherine Salas,656116,0,0,0
+a04Qk0000092W9u,3275005368,2025-06-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Shannon James,340062,0,1,1
+a04Qk00000983jV,6690178170,2025-06-20,Field,Detail Only,Virtual Call with HCP,Neurexa|RxProgram|Zemlora,Zachary Ferrell,498591,1,0,1
+a04Qk0000098O4n,3823339649,2025-06-20,Field,Detail Only,Office Visit (no prescriber contact),Neurexa|RxProgram|Trivaxa|Zemlora,Tracy House,407419,0,0,1
