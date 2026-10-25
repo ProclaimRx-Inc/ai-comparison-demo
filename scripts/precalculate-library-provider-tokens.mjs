@@ -41,7 +41,6 @@ const MODELS = [
   { id: "claude-opus-4-7", provider: "anthropic" },
   { id: "claude-sonnet-4-6", provider: "anthropic" },
   { id: "gpt-5.5", provider: "openai" },
-  { id: "gpt-5.4-mini", provider: "openai" },
   { id: "gemini-3.1-flash-lite", provider: "gemini" },
   { id: "gemini-3.1-pro-preview", provider: "gemini" },
 ]

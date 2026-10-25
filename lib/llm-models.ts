@@ -23,7 +23,6 @@ export const LLM_MODEL_GROUPS: LlmModelGroup[] = [
     vendor: "OpenAI",
     models: [
       { id: "gpt-5.5", label: "GPT-5.5" },
-      { id: "gpt-5.4-mini", label: "GPT-5.4 mini" },
     ],
   },
   {
@@ -35,7 +34,7 @@ export const LLM_MODEL_GROUPS: LlmModelGroup[] = [
   },
 ]
 
-export const DEFAULT_LLM_MODEL_ID = "gpt-5.4-mini"
+export const DEFAULT_LLM_MODEL_ID = "gpt-5.5"
 
 /** Every allowlisted model id (for validation). */
 export const ALLOWED_LLM_MODEL_IDS: string[] = LLM_MODEL_GROUPS.flatMap((g) => g.models.map((m) => m.id))
