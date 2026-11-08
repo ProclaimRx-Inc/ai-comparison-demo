@@ -1,0 +1,74 @@
+{
+  "workspace": "noclaim",
+  "spec": "noclaim",
+  "version": 1,
+  "seed": 2,
+  "through": "2025-06-30",
+  "tables": {
+    "hcp": {
+      "rows": 170,
+      "checksum": "82a6728d2fb61e85",
+      "csv_sha256": "d5b92aa140598fd5e3111799f22091d52018657d75cea4cd9ef36b553b3089dc"
+    },
+    "patient": {
+      "rows": 2683,
+      "checksum": "9c93c40c6bd989b7",
+      "csv_sha256": "5e0c7497236276fe4df8b171e50d032feafda0aa3326365a431a040fb90482aa"
+    },
+    "rx": {
+      "rows": 4184,
+      "checksum": "b86641a0e1f0a46a",
+      "csv_sha256": "47fad08e55a3d4011e11b34d48c5aca2fb6d3bba87716eeefa8bdfb3dd3410e4"
+    },
+    "claims": {
+      "rows": 1001,
+      "checksum": "7fa88fe0db4ccd1d",
+      "csv_sha256": "94fdec67210c81c3d8ff0236105846efd75c56dd156e3ea791aa243b1a249e44"
+    },
+    "rep_calls": {
+      "rows": 845,
+      "checksum": "866ea45a1b8ead9d",
+      "csv_sha256": "fbbc47f0e5a9585af0f00399fb50c9e07635a4f8725eadb008f2f559d0b93fc3"
+    },
+    "samples": {
+      "rows": 13,
+      "checksum": "f2a84b2aff36bf8d",
+      "csv_sha256": "c7ea906dcf10a61c044319c07ce6939fc87df3dd551bf6891f50f0f4e84e426b"
+    },
+    "email": {
+      "rows": 261,
+      "checksum": "89d559c2a6421869",
+      "csv_sha256": "b244b5e2a00bbc812f8f647c3f43a1e9b066d8253159ff2ea9f0e597fd83cfae"
+    },
+    "speaker_events": {
+      "rows": 280,
+      "checksum": "1d18fccb93351ab1",
+      "csv_sha256": "43a59ae913f31b4cfa7f7af030e8fbade60d3fc44f75d58c21b08360629b0330"
+    },
+    "speaker_attendance": {
+      "rows": 51,
+      "checksum": "731c8dd56a8da4d6",
+      "csv_sha256": "3fdf32b8d880a0bfaa6d9ed57c636a9410116860fd228ff60e4f7410008df290"
+    },
+    "paid_media_weekly": {
+      "rows": 1146,
+      "checksum": "a5c88531bc913491",
+      "csv_sha256": "f5e0da8195ace52687d8c8f748ce5fb40d19c098899e0fd9cfb010ff9fb7bf37"
+    },
+    "website_daily": {
+      "rows": 365,
+      "checksum": "8bdd08e07fbae185",
+      "csv_sha256": "57e99f23f6698e1297f6902497bf4a7fffa62333572da9ad280bfe1c498952e5"
+    },
+    "copay_weekly": {
+      "rows": 48,
+      "checksum": "4122202da007f0c0",
+      "csv_sha256": "fdd73b9fa908aac1ee8541057500e1537dca840b01e1341a374d8d99d33ba40f"
+    },
+    "marketing_cost_monthly": {
+      "rows": 228,
+      "checksum": "44868851b857f433",
+      "csv_sha256": "96e1da2e6657e01d7124fd931a6ebfc5a1229d87eae9118751d8fe33e6f7744e"
+    }
+  }
+}

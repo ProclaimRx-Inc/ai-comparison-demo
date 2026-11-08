@@ -1,199 +1,206 @@
 {
   "version": 3,
   "method": "provider precalc (offline) + chars/4 fallback",
+  "fileSeparatorTokens": {
+    "claude-opus-4-7": 14,
+    "claude-sonnet-4-6": 10,
+    "gpt-5.5": 12,
+    "gemini-3.1-flash-lite": 5,
+    "gemini-3.1-pro-preview": 5
+  },
   "byManifestId": {
-    "data-guide": 526,
-    "hcp": 4504,
-    "patient": 53769,
-    "rx": 81502,
-    "claims": 38359,
-    "rep-calls": 27365,
+    "data-guide": 554,
+    "hcp": 4392,
+    "patient": 52033,
+    "rx": 78608,
+    "claims": 37142,
+    "rep-calls": 29096,
     "samples": 274,
-    "email": 8964,
-    "speaker-events": 2183,
+    "email": 8662,
+    "speaker-events": 2352,
     "speaker-attendance": 234,
-    "paid-media-weekly": 15337,
-    "website-daily": 2960,
-    "copay-weekly": 203,
-    "marketing-cost-monthly": 1662
+    "paid-media-weekly": 15381,
+    "website-daily": 2951,
+    "copay-weekly": 200,
+    "marketing-cost-monthly": 1663
   },
   "byFilePath": {
-    "data_guide.md": 526,
-    "hcp.csv": 4504,
-    "patient.csv": 53769,
-    "rx.csv": 81502,
-    "claims.csv": 38359,
-    "rep_calls.csv": 27365,
+    "data_guide.md": 554,
+    "hcp.csv": 4392,
+    "patient.csv": 52033,
+    "rx.csv": 78608,
+    "claims.csv": 37142,
+    "rep_calls.csv": 29096,
     "samples.csv": 274,
-    "email.csv": 8964,
-    "speaker_events.csv": 2183,
+    "email.csv": 8662,
+    "speaker_events.csv": 2352,
     "speaker_attendance.csv": 234,
-    "paid_media_weekly.csv": 15337,
-    "website_daily.csv": 2960,
-    "copay_weekly.csv": 203,
-    "marketing_cost_monthly.csv": 1662
+    "paid_media_weekly.csv": 15381,
+    "website_daily.csv": 2951,
+    "copay_weekly.csv": 200,
+    "marketing_cost_monthly.csv": 1663
   },
   "fileStats": {
     "data_guide.md": {
-      "estimatedTokens": 526,
-      "rows": 30,
+      "estimatedTokens": 554,
+      "rows": 32,
       "columns": 1,
-      "sizeBytes": 2020,
+      "sizeBytes": 2133,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 845,
-        "claude-sonnet-4-6": 647,
-        "gpt-5.5": 571,
-        "gemini-3.1-flash-lite": 631,
-        "gemini-3.1-pro-preview": 631
+        "claude-opus-4-7": 882,
+        "claude-sonnet-4-6": 679,
+        "gpt-5.5": 598,
+        "gemini-3.1-flash-lite": 661,
+        "gemini-3.1-pro-preview": 661
       },
-      "maxLibraryPromptTokens": 845
+      "maxLibraryPromptTokens": 882
     },
     "hcp.csv": {
-      "estimatedTokens": 4504,
+      "estimatedTokens": 4392,
       "rows": 170,
       "columns": 18,
-      "sizeBytes": 17946,
+      "sizeBytes": 17498,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 11971,
-        "claude-sonnet-4-6": 8961,
-        "gpt-5.5": 7408,
-        "gemini-3.1-flash-lite": 11147,
-        "gemini-3.1-pro-preview": 11147
+        "claude-opus-4-7": 11704,
+        "claude-sonnet-4-6": 8805,
+        "gpt-5.5": 7312,
+        "gemini-3.1-flash-lite": 11037,
+        "gemini-3.1-pro-preview": 11037
       },
-      "maxLibraryPromptTokens": 11971
+      "maxLibraryPromptTokens": 11704
     },
     "patient.csv": {
-      "estimatedTokens": 53769,
-      "rows": 2736,
+      "estimatedTokens": 52033,
+      "rows": 2683,
       "columns": 13,
-      "sizeBytes": 214995,
+      "sizeBytes": 208053,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 132694,
+        "claude-sonnet-4-6": 117660,
+        "gpt-5.5": 107175,
+        "gemini-3.1-flash-lite": 150761,
+        "gemini-3.1-pro-preview": 150761
+      },
+      "maxLibraryPromptTokens": 150761,
       "dateRange": {
         "column": "next_due_date",
         "start": "2024-05-01",
         "end": "2025-12-26"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 136377,
-        "claude-sonnet-4-6": 121975,
-        "gpt-5.5": 109902,
-        "gemini-3.1-flash-lite": 154227,
-        "gemini-3.1-pro-preview": 154227
-      },
-      "maxLibraryPromptTokens": 154227
+      }
     },
     "rx.csv": {
-      "estimatedTokens": 81502,
-      "rows": 4210,
+      "estimatedTokens": 78608,
+      "rows": 4184,
       "columns": 10,
-      "sizeBytes": 325911,
+      "sizeBytes": 314336,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 190183,
+        "claude-sonnet-4-6": 163969,
+        "gpt-5.5": 149113,
+        "gemini-3.1-flash-lite": 231470,
+        "gemini-3.1-pro-preview": 231470
+      },
+      "maxLibraryPromptTokens": 231470,
       "dateRange": {
         "column": "date_submitted",
         "start": "2024-07-01",
         "end": "2025-06-30"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 200103,
-        "claude-sonnet-4-6": 173380,
-        "gpt-5.5": 158442,
-        "gemini-3.1-flash-lite": 241419,
-        "gemini-3.1-pro-preview": 241419
-      },
-      "maxLibraryPromptTokens": 241419
+      }
     },
     "claims.csv": {
-      "estimatedTokens": 38359,
-      "rows": 1033,
+      "estimatedTokens": 37142,
+      "rows": 1001,
       "columns": 17,
-      "sizeBytes": 153361,
+      "sizeBytes": 148490,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 90214,
+        "claude-sonnet-4-6": 83197,
+        "gpt-5.5": 76469,
+        "gemini-3.1-flash-lite": 123524,
+        "gemini-3.1-pro-preview": 123524
+      },
+      "maxLibraryPromptTokens": 123524,
       "dateRange": {
         "column": "received_date",
         "start": "2024-07-01",
-        "end": "2025-06-30"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 93033,
-        "claude-sonnet-4-6": 85846,
-        "gpt-5.5": 78928,
-        "gemini-3.1-flash-lite": 127630,
-        "gemini-3.1-pro-preview": 127630
-      },
-      "maxLibraryPromptTokens": 127630
+        "end": "2025-06-29"
+      }
     },
     "rep_calls.csv": {
-      "estimatedTokens": 27365,
-      "rows": 793,
+      "estimatedTokens": 29096,
+      "rows": 845,
       "columns": 12,
-      "sizeBytes": 109371,
+      "sizeBytes": 116294,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 70993,
+        "claude-sonnet-4-6": 56323,
+        "gpt-5.5": 51062,
+        "gemini-3.1-flash-lite": 65876,
+        "gemini-3.1-pro-preview": 65876
+      },
+      "maxLibraryPromptTokens": 70993,
       "dateRange": {
         "column": "call_date",
         "start": "2024-07-01",
-        "end": "2025-06-20"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 65285,
-        "claude-sonnet-4-6": 52218,
-        "gpt-5.5": 47118,
-        "gemini-3.1-flash-lite": 62431,
-        "gemini-3.1-pro-preview": 62431
-      },
-      "maxLibraryPromptTokens": 65285
+        "end": "2025-06-30"
+      }
     },
     "samples.csv": {
       "estimatedTokens": 274,
       "rows": 13,
       "columns": 7,
       "sizeBytes": 1018,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 678,
+        "claude-sonnet-4-6": 568,
+        "gpt-5.5": 520,
+        "gemini-3.1-flash-lite": 729,
+        "gemini-3.1-pro-preview": 729
+      },
+      "maxLibraryPromptTokens": 729,
       "dateRange": {
         "column": "sample_date",
-        "start": "2024-08-20",
-        "end": "2025-06-16"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 651,
-        "claude-sonnet-4-6": 544,
-        "gpt-5.5": 498,
-        "gemini-3.1-flash-lite": 739,
-        "gemini-3.1-pro-preview": 739
-      },
-      "maxLibraryPromptTokens": 739
+        "start": "2024-09-14",
+        "end": "2025-05-17"
+      }
     },
     "email.csv": {
-      "estimatedTokens": 8964,
-      "rows": 265,
+      "estimatedTokens": 8662,
+      "rows": 261,
       "columns": 8,
-      "sizeBytes": 35772,
+      "sizeBytes": 34565,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 18486,
+        "claude-sonnet-4-6": 14546,
+        "gpt-5.5": 12737,
+        "gemini-3.1-flash-lite": 17094,
+        "gemini-3.1-pro-preview": 17094
+      },
+      "maxLibraryPromptTokens": 18486,
       "dateRange": {
         "column": "sent_date",
-        "start": "2024-07-07",
-        "end": "2025-02-23"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 19347,
-        "claude-sonnet-4-6": 15140,
-        "gpt-5.5": 13300,
-        "gemini-3.1-flash-lite": 17781,
-        "gemini-3.1-pro-preview": 17781
-      },
-      "maxLibraryPromptTokens": 19347
+        "start": "2024-07-01",
+        "end": "2025-02-18"
+      }
     },
     "speaker_events.csv": {
-      "estimatedTokens": 2183,
-      "rows": 257,
+      "estimatedTokens": 2352,
+      "rows": 280,
       "columns": 4,
-      "sizeBytes": 8638,
+      "sizeBytes": 9317,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 5981,
+        "claude-sonnet-4-6": 4566,
+        "gpt-5.5": 4341,
+        "gemini-3.1-flash-lite": 5934,
+        "gemini-3.1-pro-preview": 5934
+      },
+      "maxLibraryPromptTokens": 5981,
       "dateRange": {
         "column": "event_date",
-        "start": "2024-07-06",
-        "end": "2025-06-29"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 5667,
-        "claude-sonnet-4-6": 4426,
-        "gpt-5.5": 4063,
-        "gemini-3.1-flash-lite": 5553,
-        "gemini-3.1-pro-preview": 5553
-      },
-      "maxLibraryPromptTokens": 5667
+        "start": "2024-07-04",
+        "end": "2025-06-27"
+      }
     },
     "speaker_attendance.csv": {
       "estimatedTokens": 234,
@@ -210,72 +217,65 @@
       "maxLibraryPromptTokens": 849
     },
     "paid_media_weekly.csv": {
-      "estimatedTokens": 15337,
+      "estimatedTokens": 15381,
       "rows": 1146,
       "columns": 9,
-      "sizeBytes": 61247,
+      "sizeBytes": 61424,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 36380,
-        "claude-sonnet-4-6": 31300,
-        "gpt-5.5": 27501,
-        "gemini-3.1-flash-lite": 40715,
-        "gemini-3.1-pro-preview": 40715
+        "claude-opus-4-7": 36420,
+        "claude-sonnet-4-6": 31340,
+        "gpt-5.5": 27541,
+        "gemini-3.1-flash-lite": 40892,
+        "gemini-3.1-pro-preview": 40892
       },
-      "maxLibraryPromptTokens": 40715
+      "maxLibraryPromptTokens": 40892
     },
     "website_daily.csv": {
-      "estimatedTokens": 2960,
+      "estimatedTokens": 2951,
       "rows": 365,
       "columns": 5,
-      "sizeBytes": 11737,
+      "sizeBytes": 11704,
+      "libraryPromptTokensByModel": {
+        "claude-opus-4-7": 6951,
+        "claude-sonnet-4-6": 6921,
+        "gpt-5.5": 6913,
+        "gemini-3.1-flash-lite": 11695,
+        "gemini-3.1-pro-preview": 11695
+      },
+      "maxLibraryPromptTokens": 11695,
       "dateRange": {
         "column": "date",
         "start": "2024-07-01",
         "end": "2025-06-30"
-      },
-      "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 7000,
-        "claude-sonnet-4-6": 6970,
-        "gpt-5.5": 6962,
-        "gemini-3.1-flash-lite": 11728,
-        "gemini-3.1-pro-preview": 11728
-      },
-      "maxLibraryPromptTokens": 11728
+      }
     },
     "copay_weekly.csv": {
-      "estimatedTokens": 203,
-      "rows": 49,
+      "estimatedTokens": 200,
+      "rows": 48,
       "columns": 2,
-      "sizeBytes": 714,
+      "sizeBytes": 704,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 514,
-        "claude-sonnet-4-6": 490,
-        "gpt-5.5": 484,
-        "gemini-3.1-flash-lite": 733,
-        "gemini-3.1-pro-preview": 733
+        "claude-opus-4-7": 505,
+        "claude-sonnet-4-6": 481,
+        "gpt-5.5": 475,
+        "gemini-3.1-flash-lite": 723,
+        "gemini-3.1-pro-preview": 723
       },
-      "maxLibraryPromptTokens": 733
+      "maxLibraryPromptTokens": 723
     },
     "marketing_cost_monthly.csv": {
-      "estimatedTokens": 1662,
+      "estimatedTokens": 1663,
       "rows": 228,
       "columns": 4,
-      "sizeBytes": 6538,
+      "sizeBytes": 6540,
       "libraryPromptTokensByModel": {
-        "claude-opus-4-7": 4153,
-        "claude-sonnet-4-6": 3629,
-        "gpt-5.5": 3334,
-        "gemini-3.1-flash-lite": 5166,
-        "gemini-3.1-pro-preview": 5166
+        "claude-opus-4-7": 4124,
+        "claude-sonnet-4-6": 3600,
+        "gpt-5.5": 3305,
+        "gemini-3.1-flash-lite": 5168,
+        "gemini-3.1-pro-preview": 5168
       },
-      "maxLibraryPromptTokens": 5166
+      "maxLibraryPromptTokens": 5168
     }
-  },
-  "fileSeparatorTokens": {
-    "claude-opus-4-7": 14,
-    "claude-sonnet-4-6": 10,
-    "gpt-5.5": 12,
-    "gemini-3.1-flash-lite": 5,
-    "gemini-3.1-pro-preview": 5
   }
 }
